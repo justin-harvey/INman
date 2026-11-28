@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:16:43Z",
+ "generated_at": "2026-11-28T18:26:09Z",
  "window": {
   "start": "2026-08-30",
   "end": "2026-11-27",
@@ -16,7 +16,7 @@
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (40 \u2192 72); Rhysida (10 \u2192 32); Leakeddata (18 \u2192 36); Aurora (6 \u2192 21)."
+   "text": "Climbing: INC Ransom (40 \u2192 72); Rhysida (10 \u2192 32); Leakeddata (18 \u2192 36); Booba team (8 \u2192 23)."
   },
   {
    "key": "churn",
@@ -32,7 +32,7 @@
   },
   {
    "key": "epss",
-   "text": "At least 10 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-97229 (74%, on CISA list), CVE-2026-116779 (44%, on CISA list)."
+   "text": "At least 10 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-116779 (44%, on CISA list), CVE-2026-133469 (32%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -209,13 +209,13 @@
     "attack_url": null
    },
    {
-    "name": "Aurora",
+    "name": "Booba team",
     "periods": [
-     6,
-     16,
-     21
+     8,
+     22,
+     23
     ],
-    "total": 43,
+    "total": 53,
     "attack_id": null,
     "attack_url": null
    }
@@ -392,14 +392,6 @@
      "title": "CVE-2026-123158 \u00b7 OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability"
     },
     {
-     "cve": "CVE-2026-97229",
-     "epss": 0.74315,
-     "pct": 0.9964,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
-     "kev": true,
-     "title": "CVE-2026-97229 \u00b7 GitLab Community Edition and Enterprise Edition: GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability"
-    },
-    {
      "cve": "CVE-2026-116779",
      "epss": 0.43693,
      "pct": 0.9905,
@@ -430,6 +422,14 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
      "kev": true,
      "title": "CVE-2026-129448 \u00b7 Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-40217",
+     "epss": 0.2063,
+     "pct": 0.9806,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
+     "kev": true,
+     "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
     }
    ]
   }
