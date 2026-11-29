@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-28T23:58:23Z",
+ "generated_at": "2026-11-29T07:12:31Z",
  "window": {
-  "start": "2026-08-30",
-  "end": "2026-11-27",
+  "start": "2026-08-31",
+  "end": "2026-11-28",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 954 \u2192 1,125 \u2192 1,344 per 30 days (+41%). Most of the rise is one group, n0n (14 \u2192 152 \u2192 298); without it, growth is +11%."
+   "text": "Extortion claims went 982 \u2192 1,098 \u2192 1,333 per 30 days (+36%). Most of the rise is one group, n0n (15 \u2192 151 \u2192 298); without it, growth is +7%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 121 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 83 \u2192 171 \u2192 119, Qilin 80 \u2192 100 \u2192 85)."
+   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 122 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 108 \u2192 146 \u2192 119, Qilin 76 \u2192 104 \u2192 83)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (40 \u2192 72); Rhysida (10 \u2192 32); Leakeddata (18 \u2192 36); Aurora (6 \u2192 21)."
+   "text": "Climbing: INC Ransom (41 \u2192 72); Rhysida (10 \u2192 34); Leakeddata (18 \u2192 35); Aurora (6 \u2192 21)."
   },
   {
    "key": "churn",
@@ -28,11 +28,11 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 137 a week (steady)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 138 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 10 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-116779 (44%, on CISA list), CVE-2026-133469 (32%, on CISA list)."
+   "text": "At least 11 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-133968 (63%, on CISA list), CVE-2026-116779 (44%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,19 +48,19 @@
   }
  ],
  "claims": {
-  "total": 3423,
+  "total": 3413,
   "period_days": 30,
   "periods": [
-   954,
-   1125,
-   1344
+   982,
+   1098,
+   1333
   ],
-  "change_pct": 41,
+  "change_pct": 36,
   "surger": {
    "name": "n0n",
    "periods": [
-    14,
-    152,
+    15,
+    151,
     298
    ],
    "total": 464,
@@ -68,11 +68,11 @@
    "attack_url": null
   },
   "periods_ex_surger": [
-   940,
-   973,
-   1046
+   967,
+   947,
+   1035
   ],
-  "change_pct_ex_surger": 11,
+  "change_pct_ex_surger": 7,
   "surger_peaks": [
    {
     "date": "2026-11-09",
@@ -85,46 +85,46 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-11",
-    "2026-09-18",
-    "2026-09-25",
-    "2026-10-02",
-    "2026-10-09",
-    "2026-10-16",
-    "2026-10-23",
-    "2026-10-30",
-    "2026-11-06",
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-27"
+    "2026-09-12",
+    "2026-09-19",
+    "2026-09-26",
+    "2026-10-03",
+    "2026-10-10",
+    "2026-10-17",
+    "2026-10-24",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-14",
+    "2026-11-21",
+    "2026-11-28"
    ],
    "all": [
-    214,
-    213,
-    191,
-    306,
-    213,
-    328,
-    231,
-    270,
-    235,
-    360,
-    370,
-    307
+    222,
+    203,
+    206,
+    289,
+    222,
+    327,
+    236,
+    268,
+    259,
+    332,
+    376,
+    303
    ],
    "ex_surger": [
-    214,
-    204,
-    191,
-    298,
-    209,
-    248,
-    180,
+    222,
+    194,
+    202,
+    285,
+    218,
+    241,
+    186,
+    257,
+    210,
     255,
-    199,
-    269,
-    268,
-    239
+    274,
+    235
    ]
   },
   "weekday_avg": {
@@ -133,18 +133,18 @@
    "Wednesday": 48.6,
    "Thursday": 28.9,
    "Friday": 35.3,
-   "Saturday": 19.9,
-   "Sunday": 20.9
+   "Saturday": 19.8,
+   "Sunday": 20.3
   },
   "top5_share": 39,
   "top10_share": 50,
-  "groups_active": 121,
+  "groups_active": 122,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     83,
-     171,
+     108,
+     146,
      119
     ],
     "total": 373,
@@ -154,11 +154,11 @@
    {
     "name": "Qilin",
     "periods": [
-     80,
-     100,
-     85
+     76,
+     104,
+     83
     ],
-    "total": 265,
+    "total": 263,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -178,8 +178,8 @@
    {
     "name": "INC Ransom",
     "periods": [
-     40,
-     29,
+     41,
+     28,
      72
     ],
     "total": 141,
@@ -190,10 +190,10 @@
     "name": "Rhysida",
     "periods": [
      10,
-     19,
-     32
+     21,
+     34
     ],
-    "total": 61,
+    "total": 65,
     "attack_id": null,
     "attack_url": null
    },
@@ -201,8 +201,8 @@
     "name": "Leakeddata",
     "periods": [
      18,
-     24,
-     36
+     25,
+     35
     ],
     "total": 78,
     "attack_id": null,
@@ -292,8 +292,8 @@
    {
     "name": "Storm",
     "periods": [
-     59,
-     18,
+     60,
+     17,
      0
     ],
     "total": 77,
@@ -358,29 +358,29 @@
    ]
   },
   "cve": {
-   "total": 1744,
-   "per_week": 137.3,
-   "first_half": 780,
-   "second_half": 868,
-   "direction": "flat",
+   "total": 1769,
+   "per_week": 138.5,
+   "first_half": 769,
+   "second_half": 893,
+   "direction": "rising",
    "weekly": [
-    163,
-    123,
-    112,
-    137,
+    154,
+    122,
+    121,
+    127,
     158,
     87,
     77,
     102,
-    39,
-    118,
-    50,
-    482
+    67,
+    90,
+    146,
+    411
    ]
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 10,
+   "likely": 11,
    "share_pct": 0.6,
    "top": [
     {
@@ -392,6 +392,14 @@
      "title": "CVE-2026-123158 \u00b7 OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability"
     },
     {
+     "cve": "CVE-2026-133968",
+     "epss": 0.6275,
+     "pct": 0.994,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+     "kev": true,
+     "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
+    },
+    {
      "cve": "CVE-2026-116779",
      "epss": 0.43693,
      "pct": 0.9905,
@@ -400,20 +408,20 @@
      "title": "CVE-2026-116779 \u00b7 SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability"
     },
     {
+     "cve": "CVE-2026-90817",
+     "epss": 0.37584,
+     "pct": 0.9889,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
+     "kev": true,
+     "title": "CVE-2026-90817 \u00b7 Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability"
+    },
+    {
      "cve": "CVE-2026-133469",
-     "epss": 0.31768,
-     "pct": 0.987,
+     "epss": 0.33324,
+     "pct": 0.9876,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
      "kev": true,
      "title": "CVE-2026-133469 \u00b7 Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-133968",
-     "epss": 0.27157,
-     "pct": 0.985,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "kev": true,
-     "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
     },
     {
      "cve": "CVE-2026-129448",
@@ -422,14 +430,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
      "kev": true,
      "title": "CVE-2026-129448 \u00b7 Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-40217",
-     "epss": 0.2063,
-     "pct": 0.9806,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-     "kev": true,
-     "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
     }
    ]
   }
