@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-01T06:51:31Z",
+ "generated_at": "2026-12-02T04:20:17Z",
  "window": {
-  "start": "2026-09-02",
-  "end": "2026-11-30",
+  "start": "2026-09-03",
+  "end": "2026-12-01",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 963 \u2192 1,094 \u2192 1,325 per 30 days (+38%). Most of the rise is one group, n0n (17 \u2192 151 \u2192 296); without it, growth is +9%."
+   "text": "Extortion claims went 966 \u2192 1,079 \u2192 1,346 per 30 days (+39%). Most of the rise is one group, n0n (17 \u2192 151 \u2192 297); without it, growth is +11%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 123 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 106 \u2192 145 \u2192 118, Qilin 74 \u2192 115 \u2192 82)."
+   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 122 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 110 \u2192 140 \u2192 122, Qilin 74 \u2192 122 \u2192 75)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (40 \u2192 78); Rhysida (11 \u2192 34); Leakeddata (16 \u2192 33); Aurora (7 \u2192 20)."
+   "text": "Climbing: INC Ransom (35 \u2192 81); Leakeddata (14 \u2192 35); Rhysida (13 \u2192 34); Aurora (6 \u2192 20)."
   },
   {
    "key": "churn",
@@ -28,11 +28,11 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 10 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 146 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 143 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 12 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-133968 (63%, on CISA list), CVE-2026-116779 (44%, on CISA list)."
+   "text": "At least 19 new high and critical CVEs (1%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (83%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,31 +48,31 @@
   }
  ],
  "claims": {
-  "total": 3382,
+  "total": 3391,
   "period_days": 30,
   "periods": [
-   963,
-   1094,
-   1325
+   966,
+   1079,
+   1346
   ],
-  "change_pct": 38,
+  "change_pct": 39,
   "surger": {
    "name": "n0n",
    "periods": [
     17,
     151,
-    296
+    297
    ],
-   "total": 464,
+   "total": 465,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   946,
-   943,
-   1029
+   949,
+   928,
+   1049
   ],
-  "change_pct_ex_surger": 9,
+  "change_pct_ex_surger": 11,
   "surger_peaks": [
    {
     "date": "2026-11-09",
@@ -85,52 +85,52 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-14",
-    "2026-09-21",
-    "2026-09-28",
-    "2026-10-05",
-    "2026-10-12",
-    "2026-10-19",
-    "2026-10-26",
-    "2026-11-02",
-    "2026-11-09",
-    "2026-11-16",
-    "2026-11-23",
-    "2026-11-30"
+    "2026-09-15",
+    "2026-09-22",
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01"
    ],
    "all": [
-    224,
-    191,
-    273,
+    237,
+    181,
+    305,
+    208,
+    291,
+    241,
+    297,
     219,
-    278,
-    263,
-    285,
-    240,
-    331,
-    340,
-    317,
-    269
+    393,
+    300,
+    309,
+    266
    ],
    "ex_surger": [
-    224,
-    182,
-    268,
-    213,
-    225,
-    211,
-    246,
-    231,
+    237,
+    172,
+    299,
+    203,
+    233,
+    187,
+    264,
+    201,
+    291,
     221,
-    260,
-    256,
-    229
+    249,
+    225
    ]
   },
   "weekday_avg": {
    "Monday": 67.1,
-   "Tuesday": 44.0,
-   "Wednesday": 48.6,
+   "Tuesday": 43.5,
+   "Wednesday": 50.2,
    "Thursday": 28.9,
    "Friday": 35.3,
    "Saturday": 19.8,
@@ -138,16 +138,16 @@
   },
   "top5_share": 39,
   "top10_share": 50,
-  "groups_active": 123,
+  "groups_active": 122,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     106,
-     145,
-     118
+     110,
+     140,
+     122
     ],
-    "total": 369,
+    "total": 372,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
@@ -155,8 +155,8 @@
     "name": "Qilin",
     "periods": [
      74,
-     115,
-     82
+     122,
+     75
     ],
     "total": 271,
     "attack_id": "S1242",
@@ -166,8 +166,8 @@
     "name": "Akira",
     "periods": [
      36,
-     31,
-     30
+     28,
+     33
     ],
     "total": 97,
     "attack_id": "G1024",
@@ -178,19 +178,30 @@
    {
     "name": "INC Ransom",
     "periods": [
-     40,
-     23,
-     78
+     35,
+     21,
+     81
     ],
-    "total": 141,
+    "total": 137,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
    },
    {
+    "name": "Leakeddata",
+    "periods": [
+     14,
+     29,
+     35
+    ],
+    "total": 78,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "Rhysida",
     "periods": [
-     11,
-     22,
+     13,
+     20,
      34
     ],
     "total": 67,
@@ -198,24 +209,13 @@
     "attack_url": null
    },
    {
-    "name": "Leakeddata",
-    "periods": [
-     16,
-     29,
-     33
-    ],
-    "total": 78,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "Aurora",
     "periods": [
-     7,
+     6,
      16,
      20
     ],
-    "total": 43,
+    "total": 42,
     "attack_id": null,
     "attack_url": null
    }
@@ -255,7 +255,7 @@
     "attack_url": null
    },
    {
-    "name": "Climax",
+    "name": "Aoqin leaks",
     "periods": [
      0,
      0,
@@ -266,13 +266,13 @@
     "attack_url": null
    },
    {
-    "name": "Aoqin leaks",
+    "name": "Climax",
     "periods": [
      0,
      0,
-     20
+     21
     ],
-    "total": 20,
+    "total": 21,
     "attack_id": null,
     "attack_url": null
    },
@@ -292,8 +292,8 @@
    {
     "name": "Storm",
     "periods": [
-     66,
-     11,
+     69,
+     8,
      0
     ],
     "total": 77,
@@ -323,10 +323,10 @@
     "attack_url": "https://attack.mitre.org/software/S0611"
    },
    {
-    "name": "Dragonforce",
+    "name": "Lamashtu",
     "periods": [
-     11,
      10,
+     11,
      0
     ],
     "total": 21,
@@ -334,10 +334,10 @@
     "attack_url": null
    },
    {
-    "name": "Lamashtu",
+    "name": "Dragonforce",
     "periods": [
-     10,
      11,
+     10,
      0
     ],
     "total": 21,
@@ -348,99 +348,99 @@
  },
  "vulns": {
   "kev": {
-   "total": 123,
-   "per_week": 9.6,
-   "first_half": 53,
-   "second_half": 62,
-   "direction": "rising",
+   "total": 116,
+   "per_week": 9.2,
+   "first_half": 55,
+   "second_half": 56,
+   "direction": "flat",
    "weekly": [
-    15,
-    7,
     11,
-    6,
+    11,
+    8,
     5,
-    9,
-    10,
-    8,
     7,
-    8,
-    11,
-    18
+    13,
+    6,
+    7,
+    12,
+    3,
+    13,
+    15
    ]
   },
   "cve": {
-   "total": 1856,
-   "per_week": 146.5,
-   "first_half": 791,
-   "second_half": 967,
+   "total": 1887,
+   "per_week": 142.8,
+   "first_half": 730,
+   "second_half": 983,
    "direction": "rising",
    "weekly": [
-    169,
-    96,
-    158,
-    100,
-    162,
-    106,
-    94,
-    62,
+    112,
+    114,
+    141,
+    118,
+    155,
+    90,
+    79,
     61,
-    84,
-    221,
-    445
+    129,
+    13,
+    301,
+    400
    ]
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 12,
-   "share_pct": 0.6,
+   "likely": 19,
+   "share_pct": 1.0,
    "top": [
     {
      "cve": "CVE-2026-123158",
      "epss": 0.89631,
-     "pct": 0.9986,
+     "pct": 0.9979,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
      "kev": true,
      "title": "CVE-2026-123158 \u00b7 OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability"
     },
     {
+     "cve": "CVE-2026-40217",
+     "epss": 0.83124,
+     "pct": 0.9968,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
+     "kev": true,
+     "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-116606",
+     "epss": 0.77091,
+     "pct": 0.9956,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
+     "kev": true,
+     "title": "CVE-2026-116606 (9.8): An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configurat"
+    },
+    {
+     "cve": "CVE-2026-129243",
+     "epss": 0.71195,
+     "pct": 0.9942,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+     "kev": true,
+     "title": "CVE-2026-129243 \u00b7 OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-111560",
+     "epss": 0.66465,
+     "pct": 0.993,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
+     "kev": true,
+     "title": "CVE-2026-111560 (7.2): Improper neutralization of shell metacharacters in the timezone configuration field in certain Barracuda appliance products using common Barracuda code allow"
+    },
+    {
      "cve": "CVE-2026-133968",
      "epss": 0.6275,
-     "pct": 0.994,
+     "pct": 0.9921,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
      "kev": true,
      "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-116779",
-     "epss": 0.43693,
-     "pct": 0.9905,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-     "kev": true,
-     "title": "CVE-2026-116779 \u00b7 SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-90817",
-     "epss": 0.37584,
-     "pct": 0.9889,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-     "kev": true,
-     "title": "CVE-2026-90817 \u00b7 Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-133469",
-     "epss": 0.33324,
-     "pct": 0.9876,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-     "kev": true,
-     "title": "CVE-2026-133469 \u00b7 Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-129448",
-     "epss": 0.24159,
-     "pct": 0.9833,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-     "kev": true,
-     "title": "CVE-2026-129448 \u00b7 Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability"
     }
    ]
   }
