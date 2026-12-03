@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-02T04:20:17Z",
+ "generated_at": "2026-12-03T04:16:14Z",
  "window": {
-  "start": "2026-09-03",
-  "end": "2026-12-01",
+  "start": "2026-09-04",
+  "end": "2026-12-02",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 966 \u2192 1,079 \u2192 1,346 per 30 days (+39%). Most of the rise is one group, n0n (17 \u2192 151 \u2192 297); without it, growth is +11%."
+   "text": "Extortion claims went 959 \u2192 1,121 \u2192 1,454 per 30 days (+52%). Most of the rise is one group, n0n (17 \u2192 156 \u2192 362); without it, growth is +16%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 122 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 110 \u2192 140 \u2192 122, Qilin 74 \u2192 122 \u2192 75)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 123 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 111 \u2192 163 \u2192 132, Qilin 74 \u2192 123 \u2192 84)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (35 \u2192 81); Leakeddata (14 \u2192 35); Rhysida (13 \u2192 34); Aurora (6 \u2192 20)."
+   "text": "Climbing: INC Ransom (34 \u2192 82); Leakeddata (9 \u2192 35); Rhysida (14 \u2192 34); Aurora (6 \u2192 20)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Pixelleaks, Vortex and Soul); Storm, killsec3 and Clop went quiet."
+   "text": "6 groups posted only in the last 30 days (Vortex, Pixelleaks and Soul); Storm, killsec3 and Dragonforce went quiet."
   },
   {
    "key": "rhythm",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 143 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 146 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,106 +48,106 @@
   }
  ],
  "claims": {
-  "total": 3391,
+  "total": 3534,
   "period_days": 30,
   "periods": [
-   966,
-   1079,
-   1346
+   959,
+   1121,
+   1454
   ],
-  "change_pct": 39,
+  "change_pct": 52,
   "surger": {
    "name": "n0n",
    "periods": [
     17,
-    151,
-    297
+    156,
+    362
    ],
-   "total": 465,
+   "total": 535,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   949,
-   928,
-   1049
+   942,
+   965,
+   1092
   ],
-  "change_pct_ex_surger": 11,
+  "change_pct_ex_surger": 16,
   "surger_peaks": [
+   {
+    "date": "2026-12-02",
+    "count": 70
+   },
    {
     "date": "2026-11-09",
     "count": 66
-   },
-   {
-    "date": "2026-11-16",
-    "count": 59
    }
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-15",
-    "2026-09-22",
-    "2026-09-29",
-    "2026-10-06",
-    "2026-10-13",
-    "2026-10-20",
-    "2026-10-27",
-    "2026-11-03",
-    "2026-11-10",
-    "2026-11-17",
-    "2026-11-24",
-    "2026-12-01"
+    "2026-09-16",
+    "2026-09-23",
+    "2026-09-30",
+    "2026-10-07",
+    "2026-10-14",
+    "2026-10-21",
+    "2026-10-28",
+    "2026-11-04",
+    "2026-11-11",
+    "2026-11-18",
+    "2026-11-25",
+    "2026-12-02"
    ],
    "all": [
-    237,
-    181,
-    305,
-    208,
-    291,
-    241,
+    189,
+    195,
     297,
-    219,
-    393,
-    300,
-    309,
-    266
+    212,
+    273,
+    266,
+    282,
+    261,
+    358,
+    328,
+    336,
+    331
    ],
    "ex_surger": [
-    237,
-    172,
-    299,
-    203,
-    233,
-    187,
-    264,
-    201,
-    291,
+    189,
+    186,
+    290,
+    207,
+    214,
+    206,
+    256,
+    239,
+    261,
     221,
-    249,
-    225
+    264,
+    260
    ]
   },
   "weekday_avg": {
    "Monday": 67.1,
    "Tuesday": 43.5,
-   "Wednesday": 50.2,
-   "Thursday": 28.9,
+   "Wednesday": 58.6,
+   "Thursday": 30.0,
    "Friday": 35.3,
    "Saturday": 19.8,
    "Sunday": 19.8
   },
-  "top5_share": 39,
-  "top10_share": 50,
-  "groups_active": 122,
+  "top5_share": 41,
+  "top10_share": 51,
+  "groups_active": 123,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     110,
-     140,
-     122
+     111,
+     163,
+     132
     ],
-    "total": 372,
+    "total": 406,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
@@ -155,10 +155,10 @@
     "name": "Qilin",
     "periods": [
      74,
-     122,
-     75
+     123,
+     84
     ],
-    "total": 271,
+    "total": 281,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -166,10 +166,10 @@
     "name": "Akira",
     "periods": [
      36,
-     28,
-     33
+     31,
+     32
     ],
-    "total": 97,
+    "total": 99,
     "attack_id": "G1024",
     "attack_url": "https://attack.mitre.org/groups/G1024"
    }
@@ -178,9 +178,9 @@
    {
     "name": "INC Ransom",
     "periods": [
-     35,
+     34,
      21,
-     81
+     82
     ],
     "total": 137,
     "attack_id": "G1032",
@@ -189,19 +189,19 @@
    {
     "name": "Leakeddata",
     "periods": [
-     14,
-     29,
+     9,
+     30,
      35
     ],
-    "total": 78,
+    "total": 74,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Rhysida",
     "periods": [
-     13,
-     20,
+     14,
+     19,
      34
     ],
     "total": 67,
@@ -222,6 +222,17 @@
   ],
   "new": [
    {
+    "name": "Vortex",
+    "periods": [
+     0,
+     0,
+     56
+    ],
+    "total": 56,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "Pixelleaks",
     "periods": [
      0,
@@ -229,17 +240,6 @@
      52
     ],
     "total": 52,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
-    "name": "Vortex",
-    "periods": [
-     0,
-     0,
-     42
-    ],
-    "total": 42,
     "attack_id": null,
     "attack_url": null
    },
@@ -259,9 +259,9 @@
     "periods": [
      0,
      0,
-     21
+     24
     ],
-    "total": 21,
+    "total": 24,
     "attack_id": null,
     "attack_url": null
    },
@@ -312,28 +312,6 @@
     "attack_url": null
    },
    {
-    "name": "Clop",
-    "periods": [
-     25,
-     1,
-     0
-    ],
-    "total": 26,
-    "attack_id": "S0611",
-    "attack_url": "https://attack.mitre.org/software/S0611"
-   },
-   {
-    "name": "Lamashtu",
-    "periods": [
-     10,
-     11,
-     0
-    ],
-    "total": 21,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "Dragonforce",
     "periods": [
      11,
@@ -349,44 +327,44 @@
  "vulns": {
   "kev": {
    "total": 116,
-   "per_week": 9.2,
-   "first_half": 55,
+   "per_week": 8.9,
+   "first_half": 51,
    "second_half": 56,
    "direction": "flat",
    "weekly": [
-    11,
-    11,
+    10,
     8,
-    5,
-    7,
-    13,
+    9,
+    4,
+    11,
+    9,
+    8,
     6,
+    11,
     7,
-    12,
-    3,
-    13,
-    15
+    19,
+    5
    ]
   },
   "cve": {
-   "total": 1887,
-   "per_week": 142.8,
-   "first_half": 730,
-   "second_half": 983,
+   "total": 1916,
+   "per_week": 146.2,
+   "first_half": 710,
+   "second_half": 1044,
    "direction": "rising",
    "weekly": [
-    112,
     114,
-    141,
-    118,
-    155,
-    90,
-    79,
+    107,
+    156,
+    104,
+    146,
+    83,
+    82,
     61,
-    129,
-    13,
-    301,
-    400
+    119,
+    32,
+    335,
+    415
    ]
   },
   "epss": {
@@ -416,7 +394,7 @@
      "pct": 0.9956,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
      "kev": true,
-     "title": "CVE-2026-116606 (9.8): An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configurat"
+     "title": "CVE-2026-116606 \u00b7 Barracuda Networks Barracuda Email Security Gateway (ESG): Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channe"
     },
     {
      "cve": "CVE-2026-129243",
@@ -432,7 +410,7 @@
      "pct": 0.993,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
      "kev": true,
-     "title": "CVE-2026-111560 (7.2): Improper neutralization of shell metacharacters in the timezone configuration field in certain Barracuda appliance products using common Barracuda code allow"
+     "title": "CVE-2026-111560 \u00b7 Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability"
     },
     {
      "cve": "CVE-2026-133968",
