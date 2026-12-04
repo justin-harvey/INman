@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:06:04Z",
+ "generated_at": "2026-12-04T21:59:17Z",
  "window": {
   "start": "2026-09-05",
   "end": "2026-12-03",
@@ -28,11 +28,11 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 150 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 151 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 19 new high and critical CVEs (1%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (83%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
+   "text": "At least 18 new high and critical CVEs (0.9%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (83%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -336,10 +336,10 @@
    ]
   },
   "cve": {
-   "total": 1960,
-   "per_week": 150.3,
+   "total": 1963,
+   "per_week": 150.6,
    "first_half": 699,
-   "second_half": 1105,
+   "second_half": 1108,
    "direction": "rising",
    "weekly": [
     112,
@@ -353,13 +353,13 @@
     114,
     49,
     456,
-    351
+    354
    ]
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 19,
-   "share_pct": 1.0,
+   "likely": 18,
+   "share_pct": 0.9,
    "top": [
     {
      "cve": "CVE-2026-123158",
