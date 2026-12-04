@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-03T04:16:14Z",
+ "generated_at": "2026-12-04T05:32:22Z",
  "window": {
-  "start": "2026-09-04",
-  "end": "2026-12-02",
+  "start": "2026-09-05",
+  "end": "2026-12-03",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 959 \u2192 1,121 \u2192 1,454 per 30 days (+52%). Most of the rise is one group, n0n (17 \u2192 156 \u2192 362); without it, growth is +16%."
+   "text": "Extortion claims went 947 \u2192 1,134 \u2192 1,478 per 30 days (+56%). Most of the rise is one group, n0n (17 \u2192 166 \u2192 352); without it, growth is +21%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 123 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 111 \u2192 163 \u2192 132, Qilin 74 \u2192 123 \u2192 84)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 122 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 109 \u2192 164 \u2192 132, Qilin 77 \u2192 119 \u2192 90)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (34 \u2192 82); Leakeddata (9 \u2192 35); Rhysida (14 \u2192 34); Aurora (6 \u2192 20)."
+   "text": "Climbing: INC Ransom (34 \u2192 84); Leakeddata (9 \u2192 35); Rhysida (14 \u2192 33); Aurora (5 \u2192 20)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Vortex, Pixelleaks and Soul); Storm, killsec3 and Dragonforce went quiet."
+   "text": "6 groups posted only in the last 30 days (Vortex, Pixelleaks and Soul); Storm and killsec3 went quiet."
   },
   {
    "key": "rhythm",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 146 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 150 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,31 +48,31 @@
   }
  ],
  "claims": {
-  "total": 3534,
+  "total": 3559,
   "period_days": 30,
   "periods": [
-   959,
-   1121,
-   1454
+   947,
+   1134,
+   1478
   ],
-  "change_pct": 52,
+  "change_pct": 56,
   "surger": {
    "name": "n0n",
    "periods": [
     17,
-    156,
-    362
+    166,
+    352
    ],
    "total": 535,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   942,
-   965,
-   1092
+   930,
+   968,
+   1126
   ],
-  "change_pct_ex_surger": 16,
+  "change_pct_ex_surger": 21,
   "surger_peaks": [
    {
     "date": "2026-12-02",
@@ -85,91 +85,91 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-16",
-    "2026-09-23",
-    "2026-09-30",
-    "2026-10-07",
-    "2026-10-14",
-    "2026-10-21",
-    "2026-10-28",
-    "2026-11-04",
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-12-02"
+    "2026-09-17",
+    "2026-09-24",
+    "2026-10-01",
+    "2026-10-08",
+    "2026-10-15",
+    "2026-10-22",
+    "2026-10-29",
+    "2026-11-05",
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-26",
+    "2026-12-03"
    ],
    "all": [
-    189,
-    195,
-    297,
-    212,
-    273,
-    266,
-    282,
-    261,
-    358,
-    328,
-    336,
-    331
+    184,
+    210,
+    291,
+    207,
+    299,
+    248,
+    277,
+    255,
+    335,
+    373,
+    325,
+    348
    ],
    "ex_surger": [
-    189,
-    186,
-    290,
-    207,
-    214,
-    206,
-    256,
-    239,
-    261,
-    221,
-    264,
-    260
+    184,
+    201,
+    283,
+    203,
+    233,
+    187,
+    259,
+    226,
+    245,
+    265,
+    254,
+    277
    ]
   },
   "weekday_avg": {
    "Monday": 67.1,
    "Tuesday": 43.5,
    "Wednesday": 58.6,
-   "Thursday": 30.0,
-   "Friday": 35.3,
+   "Thursday": 31.6,
+   "Friday": 36.1,
    "Saturday": 19.8,
    "Sunday": 19.8
   },
   "top5_share": 41,
   "top10_share": 51,
-  "groups_active": 123,
+  "groups_active": 122,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     111,
-     163,
+     109,
+     164,
      132
     ],
-    "total": 406,
+    "total": 405,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
    {
     "name": "Qilin",
     "periods": [
-     74,
-     123,
-     84
+     77,
+     119,
+     90
     ],
-    "total": 281,
+    "total": 286,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
    {
     "name": "Akira",
     "periods": [
-     36,
-     31,
-     32
+     34,
+     34,
+     33
     ],
-    "total": 99,
+    "total": 101,
     "attack_id": "G1024",
     "attack_url": "https://attack.mitre.org/groups/G1024"
    }
@@ -180,9 +180,9 @@
     "periods": [
      34,
      21,
-     82
+     84
     ],
-    "total": 137,
+    "total": 139,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
    },
@@ -190,10 +190,10 @@
     "name": "Leakeddata",
     "periods": [
      9,
-     30,
+     31,
      35
     ],
-    "total": 74,
+    "total": 75,
     "attack_id": null,
     "attack_url": null
    },
@@ -201,8 +201,8 @@
     "name": "Rhysida",
     "periods": [
      14,
-     19,
-     34
+     20,
+     33
     ],
     "total": 67,
     "attack_id": null,
@@ -211,11 +211,11 @@
    {
     "name": "Aurora",
     "periods": [
-     6,
+     5,
      16,
      20
     ],
-    "total": 42,
+    "total": 41,
     "attack_id": null,
     "attack_url": null
    }
@@ -248,9 +248,9 @@
     "periods": [
      0,
      0,
-     31
+     32
     ],
-    "total": 31,
+    "total": 32,
     "attack_id": null,
     "attack_url": null
    },
@@ -259,9 +259,9 @@
     "periods": [
      0,
      0,
-     24
+     25
     ],
-    "total": 24,
+    "total": 25,
     "attack_id": null,
     "attack_url": null
    },
@@ -277,13 +277,13 @@
     "attack_url": null
    },
    {
-    "name": "Curious worm",
+    "name": "Inception",
     "periods": [
      0,
      0,
-     16
+     20
     ],
-    "total": 16,
+    "total": 20,
     "attack_id": null,
     "attack_url": null
    }
@@ -292,8 +292,8 @@
    {
     "name": "Storm",
     "periods": [
-     69,
-     8,
+     70,
+     7,
      0
     ],
     "total": 77,
@@ -310,61 +310,50 @@
     "total": 46,
     "attack_id": null,
     "attack_url": null
-   },
-   {
-    "name": "Dragonforce",
-    "periods": [
-     11,
-     10,
-     0
-    ],
-    "total": 21,
-    "attack_id": null,
-    "attack_url": null
    }
   ]
  },
  "vulns": {
   "kev": {
    "total": 116,
-   "per_week": 8.9,
-   "first_half": 51,
-   "second_half": 56,
-   "direction": "flat",
+   "per_week": 8.8,
+   "first_half": 49,
+   "second_half": 57,
+   "direction": "rising",
    "weekly": [
+    8,
     10,
     8,
-    9,
-    4,
-    11,
-    9,
     8,
-    6,
+    7,
+    8,
+    10,
+    4,
     11,
     7,
     19,
-    5
+    6
    ]
   },
   "cve": {
-   "total": 1916,
-   "per_week": 146.2,
-   "first_half": 710,
-   "second_half": 1044,
+   "total": 1960,
+   "per_week": 150.3,
+   "first_half": 699,
+   "second_half": 1105,
    "direction": "rising",
    "weekly": [
+    112,
+    95,
+    150,
+    167,
+    97,
+    78,
+    79,
+    56,
     114,
-    107,
-    156,
-    104,
-    146,
-    83,
-    82,
-    61,
-    119,
-    32,
-    335,
-    415
+    49,
+    456,
+    351
    ]
   },
   "epss": {
@@ -405,20 +394,20 @@
      "title": "CVE-2026-129243 \u00b7 OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability"
     },
     {
+     "cve": "CVE-2026-90436",
+     "epss": 0.66633,
+     "pct": 0.993,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
+     "kev": true,
+     "title": "CVE-2026-90436 \u00b7 Apache Axis: Apache Axis Unsafe Reflection Vulnerability"
+    },
+    {
      "cve": "CVE-2026-111560",
      "epss": 0.66465,
      "pct": 0.993,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
      "kev": true,
      "title": "CVE-2026-111560 \u00b7 Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-133968",
-     "epss": 0.6275,
-     "pct": 0.9921,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "kev": true,
-     "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
     }
    ]
   }
