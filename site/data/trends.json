@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-05T20:55:47Z",
+ "generated_at": "2026-12-06T02:16:58Z",
  "window": {
-  "start": "2026-09-06",
-  "end": "2026-12-04",
+  "start": "2026-09-07",
+  "end": "2026-12-05",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 975 \u2192 1,167 \u2192 1,556 per 30 days (+60%). Most of the rise is one group, n0n (20 \u2192 168 \u2192 392); without it, growth is +22%."
+   "text": "Extortion claims went 1,010 \u2192 1,145 \u2192 1,550 per 30 days (+53%). Most of the rise is one group, n0n (20 \u2192 175 \u2192 385); without it, growth is +18%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 126 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 109 \u2192 163 \u2192 137, Qilin 73 \u2192 116 \u2192 92)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 125 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 135 \u2192 137 \u2192 137, Qilin 78 \u2192 113 \u2192 93)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (34 \u2192 85); Leakeddata (11 \u2192 37); m3rx (7 \u2192 32); Rhysida (14 \u2192 31)."
+   "text": "Climbing: INC Ransom (35 \u2192 85); m3rx (7 \u2192 32); Leakeddata (12 \u2192 35); Rhysida (14 \u2192 31)."
   },
   {
    "key": "churn",
@@ -24,11 +24,11 @@
   },
   {
    "key": "rhythm",
-   "text": "Mondays average 67 posts and Sundays 20. Posting is batched, so compare weeks rather than days."
+   "text": "Mondays average 67 posts and Saturdays 20. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 156 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 158 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,31 +48,31 @@
   }
  ],
  "claims": {
-  "total": 3698,
+  "total": 3705,
   "period_days": 30,
   "periods": [
-   975,
-   1167,
-   1556
+   1010,
+   1145,
+   1550
   ],
-  "change_pct": 60,
+  "change_pct": 53,
   "surger": {
    "name": "n0n",
    "periods": [
     20,
-    168,
-    392
+    175,
+    385
    ],
    "total": 580,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   955,
-   999,
-   1164
+   990,
+   970,
+   1165
   ],
-  "change_pct_ex_surger": 22,
+  "change_pct_ex_surger": 18,
   "surger_peaks": [
    {
     "date": "2026-12-02",
@@ -85,46 +85,46 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-18",
-    "2026-09-25",
-    "2026-10-02",
-    "2026-10-09",
-    "2026-10-16",
-    "2026-10-23",
-    "2026-10-30",
-    "2026-11-06",
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-27",
-    "2026-12-04"
+    "2026-09-19",
+    "2026-09-26",
+    "2026-10-03",
+    "2026-10-10",
+    "2026-10-17",
+    "2026-10-24",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-14",
+    "2026-11-21",
+    "2026-11-28",
+    "2026-12-05"
    ],
    "all": [
-    213,
-    191,
-    306,
-    213,
-    328,
-    231,
-    270,
-    235,
-    360,
-    370,
-    307,
-    473
+    203,
+    206,
+    289,
+    222,
+    327,
+    236,
+    268,
+    259,
+    332,
+    376,
+    303,
+    472
    ],
    "ex_surger": [
-    204,
-    191,
-    298,
-    209,
-    248,
-    180,
+    194,
+    202,
+    285,
+    218,
+    241,
+    186,
+    257,
+    210,
     255,
-    199,
-    269,
-    268,
-    239,
-    357
+    274,
+    235,
+    356
    ]
   },
   "weekday_avg": {
@@ -133,18 +133,18 @@
    "Wednesday": 58.6,
    "Thursday": 31.6,
    "Friday": 45.0,
-   "Saturday": 20.3,
-   "Sunday": 19.8
+   "Saturday": 20.1,
+   "Sunday": 20.7
   },
   "top5_share": 41,
   "top10_share": 51,
-  "groups_active": 126,
+  "groups_active": 125,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     109,
-     163,
+     135,
+     137,
      137
     ],
     "total": 409,
@@ -154,20 +154,20 @@
    {
     "name": "Qilin",
     "periods": [
-     73,
-     116,
-     92
+     78,
+     113,
+     93
     ],
-    "total": 281,
+    "total": 284,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
    {
     "name": "Akira",
     "periods": [
-     34,
      36,
-     31
+     38,
+     27
     ],
     "total": 101,
     "attack_id": "G1024",
@@ -178,24 +178,13 @@
    {
     "name": "INC Ransom",
     "periods": [
-     34,
-     21,
+     35,
+     20,
      85
     ],
     "total": 140,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
-   },
-   {
-    "name": "Leakeddata",
-    "periods": [
-     11,
-     31,
-     37
-    ],
-    "total": 79,
-    "attack_id": null,
-    "attack_url": null
    },
    {
     "name": "m3rx",
@@ -205,6 +194,17 @@
      32
     ],
     "total": 39,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
+    "name": "Leakeddata",
+    "periods": [
+     12,
+     32,
+     35
+    ],
+    "total": 79,
     "attack_id": null,
     "attack_url": null
    },
@@ -292,8 +292,8 @@
    {
     "name": "Storm",
     "periods": [
-     70,
-     7,
+     71,
+     6,
      0
     ],
     "total": 77,
@@ -336,24 +336,24 @@
    ]
   },
   "cve": {
-   "total": 2026,
-   "per_week": 156.2,
-   "first_half": 694,
-   "second_half": 1180,
+   "total": 2054,
+   "per_week": 158.4,
+   "first_half": 692,
+   "second_half": 1209,
    "direction": "rising",
    "weekly": [
-    123,
-    112,
-    137,
+    122,
+    121,
+    127,
     158,
     87,
     77,
     102,
-    39,
-    118,
-    50,
-    489,
-    382
+    67,
+    90,
+    146,
+    418,
+    386
    ]
   },
   "epss": {

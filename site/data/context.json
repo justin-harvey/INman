@@ -2,9 +2,9 @@
  "label": "Global leak-site posts per day (all countries)",
  "source": "RansomLook (CC BY 4.0)",
  "source_url": "https://www.ransomlook.io/",
- "latest_post_date": "2026-12-05",
+ "latest_post_date": "2026-12-06",
  "by_day": {
-  "2026-08-08": 24,
+  "2026-08-08": 22,
   "2026-08-09": 33,
   "2026-08-10": 37,
   "2026-08-11": 30,
@@ -123,6 +123,7 @@
   "2026-12-02": 159,
   "2026-12-03": 51,
   "2026-12-04": 152,
-  "2026-12-05": 16
+  "2026-12-05": 17,
+  "2026-12-06": 1
  }
 }
