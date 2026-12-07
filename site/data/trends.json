@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-06T19:14:32Z",
+ "generated_at": "2026-12-07T01:28:50Z",
  "window": {
-  "start": "2026-09-07",
-  "end": "2026-12-05",
+  "start": "2026-09-08",
+  "end": "2026-12-06",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,010 \u2192 1,145 \u2192 1,550 per 30 days (+53%). Most of the rise is one group, n0n (20 \u2192 175 \u2192 385); without it, growth is +18%."
+   "text": "Extortion claims went 992 \u2192 1,128 \u2192 1,558 per 30 days (+57%). Most of the rise is one group, n0n (21 \u2192 182 \u2192 377); without it, growth is +22%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 125 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 135 \u2192 137 \u2192 137, Qilin 78 \u2192 113 \u2192 93)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 126 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 125 \u2192 128 \u2192 137, Qilin 79 \u2192 111 \u2192 100)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (35 \u2192 85); m3rx (7 \u2192 32); Leakeddata (12 \u2192 35); Rhysida (14 \u2192 31)."
+   "text": "Climbing: INC Ransom (41 \u2192 85); m3rx (7 \u2192 32); Leakeddata (13 \u2192 32); Rhysida (13 \u2192 31)."
   },
   {
    "key": "churn",
@@ -24,15 +24,15 @@
   },
   {
    "key": "rhythm",
-   "text": "Mondays average 67 posts and Saturdays 20. Posting is batched, so compare weeks rather than days."
+   "text": "Mondays average 68 posts and Saturdays 20. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 158 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 163 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 17 new high and critical CVEs (0.8%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (83%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
+   "text": "At least 17 new high and critical CVEs (0.8%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (84%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,31 +48,31 @@
   }
  ],
  "claims": {
-  "total": 3705,
+  "total": 3678,
   "period_days": 30,
   "periods": [
-   1010,
-   1145,
-   1550
+   992,
+   1128,
+   1558
   ],
-  "change_pct": 53,
+  "change_pct": 57,
   "surger": {
    "name": "n0n",
    "periods": [
-    20,
-    175,
-    385
+    21,
+    182,
+    377
    ],
    "total": 580,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   990,
-   970,
-   1165
+   971,
+   946,
+   1181
   ],
-  "change_pct_ex_surger": 18,
+  "change_pct_ex_surger": 22,
   "surger_peaks": [
    {
     "date": "2026-12-02",
@@ -85,80 +85,80 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-19",
-    "2026-09-26",
-    "2026-10-03",
-    "2026-10-10",
-    "2026-10-17",
-    "2026-10-24",
-    "2026-10-31",
-    "2026-11-07",
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-28",
-    "2026-12-05"
+    "2026-09-20",
+    "2026-09-27",
+    "2026-10-04",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06"
    ],
    "all": [
-    203,
-    206,
-    289,
-    222,
-    327,
+    208,
+    245,
+    250,
     236,
-    268,
+    322,
+    239,
     259,
-    332,
-    376,
+    258,
+    336,
+    370,
     303,
-    472
+    489
    ],
    "ex_surger": [
-    194,
-    202,
-    285,
-    218,
+    199,
     241,
-    186,
-    257,
-    210,
-    255,
-    274,
-    235,
-    356
+    246,
+    219,
+    239,
+    193,
+    254,
+    209,
+    249,
+    277,
+    236,
+    373
    ]
   },
   "weekday_avg": {
-   "Monday": 67.1,
+   "Monday": 67.8,
    "Tuesday": 43.5,
    "Wednesday": 58.6,
    "Thursday": 31.6,
    "Friday": 45.0,
    "Saturday": 20.1,
-   "Sunday": 20.7
+   "Sunday": 21.5
   },
   "top5_share": 41,
   "top10_share": 51,
-  "groups_active": 125,
+  "groups_active": 126,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     135,
-     137,
+     125,
+     128,
      137
     ],
-    "total": 409,
+    "total": 390,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
    {
     "name": "Qilin",
     "periods": [
-     78,
-     113,
-     93
+     79,
+     111,
+     100
     ],
-    "total": 284,
+    "total": 290,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -166,8 +166,8 @@
     "name": "Akira",
     "periods": [
      36,
-     38,
-     27
+     40,
+     25
     ],
     "total": 101,
     "attack_id": "G1024",
@@ -178,11 +178,11 @@
    {
     "name": "INC Ransom",
     "periods": [
-     35,
-     20,
+     41,
+     13,
      85
     ],
-    "total": 140,
+    "total": 139,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
    },
@@ -200,9 +200,9 @@
    {
     "name": "Leakeddata",
     "periods": [
-     12,
-     32,
-     35
+     13,
+     34,
+     32
     ],
     "total": 79,
     "attack_id": null,
@@ -211,11 +211,11 @@
    {
     "name": "Rhysida",
     "periods": [
-     14,
+     13,
      22,
      31
     ],
-    "total": 67,
+    "total": 66,
     "attack_id": null,
     "attack_url": null
    }
@@ -292,8 +292,8 @@
    {
     "name": "Storm",
     "periods": [
-     71,
-     6,
+     72,
+     5,
      0
     ],
     "total": 77,
@@ -322,9 +322,9 @@
    "direction": "rising",
    "weekly": [
     7,
-    10,
-    7,
+    12,
     6,
+    5,
     9,
     8,
     10,
@@ -336,24 +336,24 @@
    ]
   },
   "cve": {
-   "total": 2054,
-   "per_week": 158.4,
-   "first_half": 692,
-   "second_half": 1209,
+   "total": 2096,
+   "per_week": 162.8,
+   "first_half": 694,
+   "second_half": 1259,
    "direction": "rising",
    "weekly": [
-    122,
-    121,
-    127,
+    120,
+    138,
+    111,
     158,
-    87,
-    77,
-    102,
-    67,
-    90,
-    146,
-    418,
-    386
+    86,
+    81,
+    98,
+    69,
+    88,
+    173,
+    440,
+    391
    ]
   },
   "epss": {
@@ -371,8 +371,8 @@
     },
     {
      "cve": "CVE-2026-40217",
-     "epss": 0.83124,
-     "pct": 0.9968,
+     "epss": 0.84032,
+     "pct": 0.997,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
      "kev": true,
      "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
@@ -384,14 +384,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
      "kev": true,
      "title": "CVE-2026-116606 \u00b7 Barracuda Networks Barracuda Email Security Gateway (ESG): Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channe"
-    },
-    {
-     "cve": "CVE-2026-129243",
-     "epss": 0.71195,
-     "pct": 0.9942,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-     "kev": true,
-     "title": "CVE-2026-129243 \u00b7 OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability"
     },
     {
      "cve": "CVE-2026-90436",
@@ -408,6 +400,14 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
      "kev": true,
      "title": "CVE-2026-111560 \u00b7 Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-133968",
+     "epss": 0.62874,
+     "pct": 0.9922,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+     "kev": true,
+     "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
     }
    ]
   }
