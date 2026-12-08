@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T10:30:23Z",
+ "generated_at": "2026-12-08T00:01:05Z",
  "window": {
-  "start": "2026-09-08",
-  "end": "2026-12-06",
+  "start": "2026-09-09",
+  "end": "2026-12-07",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 992 \u2192 1,128 \u2192 1,558 per 30 days (+57%). Most of the rise is one group, n0n (21 \u2192 182 \u2192 377); without it, growth is +22%."
+   "text": "Extortion claims went 997 \u2192 1,146 \u2192 1,590 per 30 days (+59%). Most of the rise is one group, n0n (21 \u2192 196 \u2192 389); without it, growth is +23%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 126 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 125 \u2192 128 \u2192 137, Qilin 79 \u2192 111 \u2192 100)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 126 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 125 \u2192 128 \u2192 155, Qilin 79 \u2192 120 \u2192 91)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (41 \u2192 85); m3rx (7 \u2192 32); Leakeddata (13 \u2192 32); Rhysida (13 \u2192 31)."
+   "text": "Climbing: INC Ransom (42 \u2192 91); m3rx (7 \u2192 32); Leakeddata (15 \u2192 33); Rhysida (12 \u2192 29)."
   },
   {
    "key": "churn",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 163 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 164 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,31 +48,31 @@
   }
  ],
  "claims": {
-  "total": 3678,
+  "total": 3733,
   "period_days": 30,
   "periods": [
-   992,
-   1128,
-   1558
+   997,
+   1146,
+   1590
   ],
-  "change_pct": 57,
+  "change_pct": 59,
   "surger": {
    "name": "n0n",
    "periods": [
     21,
-    182,
-    377
+    196,
+    389
    ],
-   "total": 580,
+   "total": 606,
    "attack_id": null,
    "attack_url": null
   },
   "periods_ex_surger": [
-   971,
-   946,
-   1181
+   976,
+   950,
+   1201
   ],
-  "change_pct_ex_surger": 22,
+  "change_pct_ex_surger": 23,
   "surger_peaks": [
    {
     "date": "2026-12-02",
@@ -85,51 +85,51 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-20",
-    "2026-09-27",
-    "2026-10-04",
-    "2026-10-11",
-    "2026-10-18",
-    "2026-10-25",
-    "2026-11-01",
-    "2026-11-08",
-    "2026-11-15",
-    "2026-11-22",
-    "2026-11-29",
-    "2026-12-06"
+    "2026-09-21",
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-07"
    ],
    "all": [
-    208,
-    245,
-    250,
-    236,
-    322,
-    239,
-    259,
-    258,
-    336,
-    370,
-    303,
-    489
+    191,
+    273,
+    219,
+    278,
+    263,
+    285,
+    240,
+    331,
+    340,
+    317,
+    269,
+    524
    ],
    "ex_surger": [
-    199,
-    241,
+    182,
+    268,
+    213,
+    225,
+    211,
     246,
-    219,
-    239,
-    193,
-    254,
-    209,
-    249,
-    277,
-    236,
-    373
+    231,
+    221,
+    260,
+    256,
+    229,
+    382
    ]
   },
   "weekday_avg": {
-   "Monday": 67.8,
-   "Tuesday": 43.5,
+   "Monday": 68.5,
+   "Tuesday": 45.4,
    "Wednesday": 58.6,
    "Thursday": 31.6,
    "Friday": 45.0,
@@ -145,9 +145,9 @@
     "periods": [
      125,
      128,
-     137
+     155
     ],
-    "total": 390,
+    "total": 408,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
@@ -155,8 +155,8 @@
     "name": "Qilin",
     "periods": [
      79,
-     111,
-     100
+     120,
+     91
     ],
     "total": 290,
     "attack_id": "S1242",
@@ -165,11 +165,11 @@
    {
     "name": "Akira",
     "periods": [
-     36,
+     33,
      40,
      25
     ],
-    "total": 101,
+    "total": 98,
     "attack_id": "G1024",
     "attack_url": "https://attack.mitre.org/groups/G1024"
    }
@@ -178,11 +178,11 @@
    {
     "name": "INC Ransom",
     "periods": [
-     41,
-     13,
-     85
+     42,
+     12,
+     91
     ],
-    "total": 139,
+    "total": 145,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
    },
@@ -200,22 +200,22 @@
    {
     "name": "Leakeddata",
     "periods": [
-     13,
-     34,
-     32
+     15,
+     33,
+     33
     ],
-    "total": 79,
+    "total": 81,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Rhysida",
     "periods": [
-     13,
-     22,
-     31
+     12,
+     24,
+     29
     ],
-    "total": 66,
+    "total": 65,
     "attack_id": null,
     "attack_url": null
    }
@@ -226,9 +226,9 @@
     "periods": [
      0,
      0,
-     56
+     60
     ],
-    "total": 56,
+    "total": 60,
     "attack_id": null,
     "attack_url": null
    },
@@ -248,9 +248,9 @@
     "periods": [
      0,
      0,
-     29
+     30
     ],
-    "total": 29,
+    "total": 30,
     "attack_id": null,
     "attack_url": null
    },
@@ -315,45 +315,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 119,
+   "total": 116,
    "per_week": 8.8,
-   "first_half": 47,
-   "second_half": 58,
+   "first_half": 48,
+   "second_half": 57,
    "direction": "rising",
    "weekly": [
     7,
-    12,
+    11,
     6,
     5,
     9,
-    8,
     10,
-    3,
-    12,
-    9,
+    8,
+    7,
+    8,
+    11,
     18,
-    6
+    5
    ]
   },
   "cve": {
-   "total": 2096,
-   "per_week": 162.8,
-   "first_half": 694,
-   "second_half": 1259,
+   "total": 2057,
+   "per_week": 164.1,
+   "first_half": 716,
+   "second_half": 1253,
    "direction": "rising",
    "weekly": [
-    120,
-    138,
-    111,
+    96,
     158,
-    86,
-    81,
-    98,
-    69,
-    88,
-    173,
-    440,
-    391
+    100,
+    162,
+    106,
+    94,
+    62,
+    61,
+    84,
+    221,
+    450,
+    375
    ]
   },
   "epss": {
@@ -387,8 +387,8 @@
     },
     {
      "cve": "CVE-2026-90436",
-     "epss": 0.66633,
-     "pct": 0.993,
+     "epss": 0.70714,
+     "pct": 0.9941,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
      "kev": true,
      "title": "CVE-2026-90436 \u00b7 Apache Axis: Apache Axis Unsafe Reflection Vulnerability"
