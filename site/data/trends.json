@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:06:30Z",
+ "generated_at": "2026-12-09T22:25:11Z",
  "window": {
   "start": "2026-09-10",
   "end": "2026-12-08",
@@ -32,7 +32,7 @@
   },
   {
    "key": "epss",
-   "text": "At least 18 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (84%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
+   "text": "At least 18 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-40217 (84%, on CISA list), CVE-2026-116606 (77%, on CISA list), CVE-2026-90436 (69%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -362,14 +362,6 @@
    "share_pct": 0.7,
    "top": [
     {
-     "cve": "CVE-2026-123158",
-     "epss": 0.89631,
-     "pct": 0.9979,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
-     "kev": true,
-     "title": "CVE-2026-123158 \u00b7 OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability"
-    },
-    {
      "cve": "CVE-2026-40217",
      "epss": 0.84032,
      "pct": 0.997,
@@ -408,6 +400,14 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
      "kev": true,
      "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-61500",
+     "epss": 0.5532,
+     "pct": 0.9906,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+     "kev": true,
+     "title": "CVE-2026-61500 \u00b7 Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
     }
    ]
   }
