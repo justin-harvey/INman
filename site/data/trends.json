@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-08T22:20:11Z",
+ "generated_at": "2026-12-09T07:06:30Z",
  "window": {
-  "start": "2026-09-09",
-  "end": "2026-12-07",
+  "start": "2026-09-10",
+  "end": "2026-12-08",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 997 \u2192 1,146 \u2192 1,590 per 30 days (+59%). Most of the rise is one group, n0n (21 \u2192 196 \u2192 389); without it, growth is +23%."
+   "text": "Extortion claims went 957 \u2192 1,124 \u2192 1,621 per 30 days (+69%). Most of the rise is one group, n0n (21 \u2192 196 \u2192 389); without it, growth is +32%."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 126 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 125 \u2192 128 \u2192 155, Qilin 79 \u2192 120 \u2192 91)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 128 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 124 \u2192 127 \u2192 155, Qilin 81 \u2192 116 \u2192 93)."
   },
   {
    "key": "rising",
-   "text": "Climbing: INC Ransom (42 \u2192 91); m3rx (7 \u2192 32); Leakeddata (15 \u2192 33); Rhysida (12 \u2192 29)."
+   "text": "Climbing: INC Ransom (41 \u2192 91); m3rx (7 \u2192 32); Leakeddata (16 \u2192 35); Aurora (4 \u2192 22)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Vortex, Pixelleaks and Alduin); Storm and killsec3 went quiet."
+   "text": "6 groups posted only in the last 30 days (Vortex, Pixelleaks and Alduin); killsec3 and Storm went quiet."
   },
   {
    "key": "rhythm",
@@ -28,11 +28,11 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 166 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (steady); new high and critical CVEs ran about 202 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 17 new high and critical CVEs (0.8%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (84%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
+   "text": "At least 18 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-123158 (90%, on CISA list), CVE-2026-40217 (84%, on CISA list), CVE-2026-116606 (77%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,14 +48,14 @@
   }
  ],
  "claims": {
-  "total": 3733,
+  "total": 3702,
   "period_days": 30,
   "periods": [
-   997,
-   1146,
-   1590
+   957,
+   1124,
+   1621
   ],
-  "change_pct": 59,
+  "change_pct": 69,
   "surger": {
    "name": "n0n",
    "periods": [
@@ -68,11 +68,11 @@
    "attack_url": null
   },
   "periods_ex_surger": [
-   976,
-   950,
-   1201
+   936,
+   928,
+   1232
   ],
-  "change_pct_ex_surger": 23,
+  "change_pct_ex_surger": 32,
   "surger_peaks": [
    {
     "date": "2026-12-02",
@@ -85,52 +85,52 @@
   ],
   "weekly": {
    "week_ending": [
-    "2026-09-21",
-    "2026-09-28",
-    "2026-10-05",
-    "2026-10-12",
-    "2026-10-19",
-    "2026-10-26",
-    "2026-11-02",
-    "2026-11-09",
-    "2026-11-16",
-    "2026-11-23",
-    "2026-11-30",
-    "2026-12-07"
+    "2026-09-22",
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08"
    ],
    "all": [
-    191,
-    273,
+    181,
+    305,
+    208,
+    291,
+    241,
+    297,
     219,
-    278,
-    263,
-    285,
-    240,
-    331,
-    340,
-    317,
-    269,
-    524
+    393,
+    300,
+    309,
+    266,
+    533
    ],
    "ex_surger": [
-    182,
-    268,
-    213,
-    225,
-    211,
-    246,
-    231,
+    172,
+    299,
+    203,
+    233,
+    187,
+    264,
+    201,
+    291,
     221,
-    260,
-    256,
-    229,
-    382
+    249,
+    225,
+    392
    ]
   },
   "weekday_avg": {
    "Monday": 68.5,
-   "Tuesday": 45.4,
-   "Wednesday": 58.6,
+   "Tuesday": 45.5,
+   "Wednesday": 57.0,
    "Thursday": 31.6,
    "Friday": 45.0,
    "Saturday": 20.1,
@@ -138,25 +138,25 @@
   },
   "top5_share": 41,
   "top10_share": 51,
-  "groups_active": 126,
+  "groups_active": 128,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     125,
-     128,
+     124,
+     127,
      155
     ],
-    "total": 408,
+    "total": 406,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
    {
     "name": "Qilin",
     "periods": [
-     79,
-     120,
-     91
+     81,
+     116,
+     93
     ],
     "total": 290,
     "attack_id": "S1242",
@@ -165,11 +165,11 @@
    {
     "name": "Akira",
     "periods": [
-     33,
-     40,
-     25
+     35,
+     38,
+     24
     ],
-    "total": 98,
+    "total": 97,
     "attack_id": "G1024",
     "attack_url": "https://attack.mitre.org/groups/G1024"
    }
@@ -178,11 +178,11 @@
    {
     "name": "INC Ransom",
     "periods": [
-     42,
+     41,
      12,
      91
     ],
-    "total": 145,
+    "total": 144,
     "attack_id": "G1032",
     "attack_url": "https://attack.mitre.org/groups/G1032"
    },
@@ -200,22 +200,22 @@
    {
     "name": "Leakeddata",
     "periods": [
-     15,
-     33,
-     33
+     16,
+     32,
+     35
     ],
-    "total": 81,
+    "total": 83,
     "attack_id": null,
     "attack_url": null
    },
    {
-    "name": "Rhysida",
+    "name": "Aurora",
     "periods": [
-     12,
-     24,
-     29
+     4,
+     14,
+     22
     ],
-    "total": 65,
+    "total": 40,
     "attack_id": null,
     "attack_url": null
    }
@@ -226,9 +226,9 @@
     "periods": [
      0,
      0,
-     60
+     64
     ],
-    "total": 60,
+    "total": 64,
     "attack_id": null,
     "attack_url": null
    },
@@ -259,9 +259,9 @@
     "periods": [
      0,
      0,
-     25
+     26
     ],
-    "total": 25,
+    "total": 26,
     "attack_id": null,
     "attack_url": null
    },
@@ -290,17 +290,6 @@
   ],
   "quiet": [
    {
-    "name": "Storm",
-    "periods": [
-     72,
-     5,
-     0
-    ],
-    "total": 77,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "killsec3",
     "periods": [
      46,
@@ -310,56 +299,67 @@
     "total": 46,
     "attack_id": null,
     "attack_url": null
+   },
+   {
+    "name": "Storm",
+    "periods": [
+     32,
+     5,
+     0
+    ],
+    "total": 37,
+    "attack_id": null,
+    "attack_url": null
    }
   ]
  },
  "vulns": {
   "kev": {
-   "total": 116,
+   "total": 112,
    "per_week": 8.8,
-   "first_half": 48,
-   "second_half": 57,
-   "direction": "rising",
+   "first_half": 50,
+   "second_half": 55,
+   "direction": "flat",
    "weekly": [
-    7,
     11,
-    6,
+    8,
     5,
-    9,
-    10,
-    8,
     7,
-    8,
-    11,
-    18,
+    13,
+    6,
+    7,
+    12,
+    3,
+    13,
+    15,
     5
    ]
   },
   "cve": {
-   "total": 2079,
-   "per_week": 165.9,
-   "first_half": 716,
-   "second_half": 1275,
+   "total": 2515,
+   "per_week": 202.5,
+   "first_half": 697,
+   "second_half": 1733,
    "direction": "rising",
    "weekly": [
-    96,
-    158,
-    100,
-    162,
-    106,
-    94,
-    62,
+    114,
+    141,
+    118,
+    155,
+    90,
+    79,
     61,
-    84,
-    221,
-    450,
-    397
+    129,
+    13,
+    301,
+    414,
+    815
    ]
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 17,
-   "share_pct": 0.8,
+   "likely": 18,
+   "share_pct": 0.7,
    "top": [
     {
      "cve": "CVE-2026-123158",
@@ -387,8 +387,8 @@
     },
     {
      "cve": "CVE-2026-90436",
-     "epss": 0.70714,
-     "pct": 0.9941,
+     "epss": 0.69493,
+     "pct": 0.9938,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
      "kev": true,
      "title": "CVE-2026-90436 \u00b7 Apache Axis: Apache Axis Unsafe Reflection Vulnerability"
