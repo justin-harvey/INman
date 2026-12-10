@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-09T22:24:07+00:00",
+ "updated_at": "2026-12-10T10:47:19+00:00",
  "feeds": {
   "ransomware.live": "skipped (RL_ENABLED is not true; see README licensing note)",
   "sec_edgar": "error: RuntimeError: SEC refused the request (403): set the repository variable SEC_USER_AGENT to '<your organization> <contact email>'",
   "hhs_ocr": "ok (0 in the last 60 days; first page only (0 rows; table controls not found))",
-  "ransomwatch": "ok, 4925 posts in window",
+  "ransomwatch": "ok, 4974 posts in window",
   "overrides": "0 applied"
  },
  "total": 187,
