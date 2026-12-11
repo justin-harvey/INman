@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:21:10Z",
+ "generated_at": "2026-12-11T21:22:05Z",
  "window": {
   "start": "2026-09-12",
   "end": "2026-12-10",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 216 a week (rising)."
+   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 217 a week (rising)."
   },
   {
    "key": "epss",
@@ -347,10 +347,10 @@
    ]
   },
   "cve": {
-   "total": 2702,
-   "per_week": 216.4,
+   "total": 2705,
+   "per_week": 216.7,
    "first_half": 666,
-   "second_half": 1931,
+   "second_half": 1934,
    "direction": "rising",
    "weekly": [
     95,
@@ -364,7 +364,7 @@
     49,
     456,
     378,
-    878
+    881
    ]
   },
   "epss": {
