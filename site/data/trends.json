@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:16:42Z",
+ "generated_at": "2026-12-13T18:23:40Z",
  "window": {
   "start": "2026-09-14",
   "end": "2026-12-12",
@@ -266,7 +266,7 @@
     "attack_url": null
    },
    {
-    "name": "Redwire",
+    "name": "Netrunner",
     "periods": [
      0,
      0,
@@ -277,7 +277,7 @@
     "attack_url": null
    },
    {
-    "name": "Netrunner",
+    "name": "Redwire",
     "periods": [
      0,
      0,
