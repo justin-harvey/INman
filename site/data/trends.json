@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:43:12Z",
+ "generated_at": "2026-12-16T22:10:06Z",
  "window": {
   "start": "2026-09-17",
   "end": "2026-12-15",
@@ -16,7 +16,7 @@
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (101 \u2192 369); Brain cipher (14 \u2192 50); m3rx (7 \u2192 34); Rhysida (15 \u2192 42)."
+   "text": "Climbing: n0n (101 \u2192 369); Brain cipher (14 \u2192 50); Rhysida (15 \u2192 42); m3rx (7 \u2192 34)."
   },
   {
    "key": "churn",
@@ -32,7 +32,7 @@
   },
   {
    "key": "epss",
-   "text": "At least 20 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-142748 (100%, on CISA list), CVE-2026-105519 (88%, on CISA list), CVE-2026-40217 (84%, on CISA list)."
+   "text": "At least 20 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list), CVE-2025-4123 (97%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -166,17 +166,6 @@
     "attack_url": null
    },
    {
-    "name": "m3rx",
-    "periods": [
-     7,
-     0,
-     34
-    ],
-    "total": 41,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "Rhysida",
     "periods": [
      15,
@@ -184,6 +173,17 @@
      42
     ],
     "total": 76,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
+    "name": "m3rx",
+    "periods": [
+     7,
+     0,
+     34
+    ],
+    "total": 41,
     "attack_id": null,
     "attack_url": null
    }
@@ -349,6 +349,30 @@
      "title": "CVE-2026-142748 \u00b7 Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability \u00b7 used in ransomware"
     },
     {
+     "cve": "CVE-2025-29927",
+     "epss": 0.99225,
+     "pct": 0.9994,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+     "kev": true,
+     "title": "CVE-2025-29927 \u00b7 Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability"
+    },
+    {
+     "cve": "CVE-2025-4123",
+     "epss": 0.97396,
+     "pct": 0.999,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+     "kev": true,
+     "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+    },
+    {
+     "cve": "CVE-2022-0342",
+     "epss": 0.94874,
+     "pct": 0.9986,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+     "kev": true,
+     "title": "CVE-2022-0342 \u00b7 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+    },
+    {
      "cve": "CVE-2026-105519",
      "epss": 0.87938,
      "pct": 0.9977,
@@ -363,30 +387,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
      "kev": true,
      "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-133968",
-     "epss": 0.78206,
-     "pct": 0.9959,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "kev": true,
-     "title": "CVE-2026-133968 \u00b7 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-145705",
-     "epss": 0.72903,
-     "pct": 0.9947,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-     "kev": false,
-     "title": "CVE-2026-145705 (7.5): Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
-    },
-    {
-     "cve": "CVE-2026-90436",
-     "epss": 0.71864,
-     "pct": 0.9944,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-     "kev": true,
-     "title": "CVE-2026-90436 \u00b7 Apache Axis: Apache Axis Unsafe Reflection Vulnerability"
     }
    ]
   }
