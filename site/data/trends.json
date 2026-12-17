@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-16T22:10:06Z",
+ "generated_at": "2026-12-17T02:46:00Z",
  "window": {
-  "start": "2026-09-17",
-  "end": "2026-12-15",
+  "start": "2026-09-18",
+  "end": "2026-12-16",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,096 \u2192 1,132 \u2192 1,777 per 30 days (+62%)."
+   "text": "Extortion claims went 1,091 \u2192 1,243 \u2192 1,815 per 30 days (+66%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 40% of claims and the top 10 post 50%, out of 136 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 139 \u2192 105 \u2192 161, Qilin 89 \u2192 99 \u2192 105)."
+   "text": "The top 5 groups post 40% of claims and the top 10 post 50%, out of 138 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 139 \u2192 122 \u2192 144, Qilin 85 \u2192 113 \u2192 93)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (101 \u2192 369); Brain cipher (14 \u2192 50); Rhysida (15 \u2192 42); m3rx (7 \u2192 34)."
+   "text": "Climbing: n0n (107 \u2192 334); Brain cipher (11 \u2192 50); Rhysida (15 \u2192 43); m3rx (7 \u2192 34)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and Alduin); killsec3, Storm and Audit team went quiet."
+   "text": "6 groups posted only in the last 30 days (2027 dataleaks, Bavacai and Alduin); killsec3, Storm and Audit team went quiet."
   },
   {
    "key": "rhythm",
-   "text": "Mondays average 68 posts and Saturdays 22. Posting is batched, so compare weeks rather than days."
+   "text": "Wednesdays average 73 posts and Saturdays 22. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 9 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 246 a week (rising)."
+   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 252 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 20 new high and critical CVEs (0.7%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list), CVE-2025-4123 (97%, on CISA list)."
+   "text": "At least 20 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list), CVE-2025-4123 (97%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,72 +48,72 @@
   }
  ],
  "claims": {
-  "total": 4005,
+  "total": 4149,
   "period_days": 30,
   "periods": [
-   1096,
-   1132,
-   1777
+   1091,
+   1243,
+   1815
   ],
-  "change_pct": 62,
+  "change_pct": 66,
   "surger": null,
   "periods_ex_surger": [
-   1096,
-   1132,
-   1777
+   1091,
+   1243,
+   1815
   ],
-  "change_pct_ex_surger": 62,
+  "change_pct_ex_surger": 66,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-09-29",
-    "2026-10-06",
-    "2026-10-13",
-    "2026-10-20",
-    "2026-10-27",
-    "2026-11-03",
-    "2026-11-10",
-    "2026-11-17",
-    "2026-11-24",
-    "2026-12-01",
-    "2026-12-08",
-    "2026-12-15"
+    "2026-09-30",
+    "2026-10-07",
+    "2026-10-14",
+    "2026-10-21",
+    "2026-10-28",
+    "2026-11-04",
+    "2026-11-11",
+    "2026-11-18",
+    "2026-11-25",
+    "2026-12-02",
+    "2026-12-09",
+    "2026-12-16"
    ],
    "all": [
-    305,
-    208,
-    291,
-    241,
     297,
-    219,
-    393,
-    300,
-    309,
+    212,
+    273,
     266,
-    533,
-    492
+    282,
+    261,
+    358,
+    328,
+    336,
+    331,
+    502,
+    530
    ],
    "ex_surger": null
   },
   "weekday_avg": {
    "Monday": 67.9,
    "Tuesday": 49.2,
-   "Wednesday": 65.2,
-   "Thursday": 37.1,
+   "Wednesday": 72.9,
+   "Thursday": 38.3,
    "Friday": 48.6,
    "Saturday": 22.2,
    "Sunday": 22.9
   },
   "top5_share": 40,
   "top10_share": 50,
-  "groups_active": 136,
+  "groups_active": 138,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
      139,
-     105,
-     161
+     122,
+     144
     ],
     "total": 405,
     "attack_id": "G1058",
@@ -122,20 +122,20 @@
    {
     "name": "Qilin",
     "periods": [
-     89,
-     99,
-     105
+     85,
+     113,
+     93
     ],
-    "total": 293,
+    "total": 291,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
    {
     "name": "INC Ransom",
     "periods": [
-     42,
-     53,
-     48
+     39,
+     55,
+     49
     ],
     "total": 143,
     "attack_id": "G1032",
@@ -146,22 +146,22 @@
    {
     "name": "n0n",
     "periods": [
-     101,
-     203,
-     369
+     107,
+     256,
+     334
     ],
-    "total": 673,
+    "total": 697,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Brain cipher",
     "periods": [
-     14,
+     11,
      20,
      50
     ],
-    "total": 84,
+    "total": 81,
     "attack_id": null,
     "attack_url": null
    },
@@ -169,10 +169,10 @@
     "name": "Rhysida",
     "periods": [
      15,
-     19,
-     42
+     21,
+     43
     ],
-    "total": 76,
+    "total": 79,
     "attack_id": null,
     "attack_url": null
    },
@@ -190,6 +190,17 @@
   ],
   "new": [
    {
+    "name": "2027 dataleaks",
+    "periods": [
+     0,
+     0,
+     113
+    ],
+    "total": 113,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "Bavacai",
     "periods": [
      0,
@@ -197,17 +208,6 @@
      48
     ],
     "total": 48,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
-    "name": "2027 dataleaks",
-    "periods": [
-     0,
-     0,
-     44
-    ],
-    "total": 44,
     "attack_id": null,
     "attack_url": null
    },
@@ -234,6 +234,17 @@
     "attack_url": null
    },
    {
+    "name": "Memory hole",
+    "periods": [
+     0,
+     0,
+     20
+    ],
+    "total": 20,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "Shard",
     "periods": [
      0,
@@ -241,17 +252,6 @@
      13
     ],
     "total": 13,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
-    "name": "Gorgona",
-    "periods": [
-     0,
-     0,
-     12
-    ],
-    "total": 12,
     "attack_id": null,
     "attack_url": null
    }
@@ -294,56 +294,56 @@
  },
  "vulns": {
   "kev": {
-   "total": 115,
-   "per_week": 8.9,
-   "first_half": 46,
-   "second_half": 61,
+   "total": 137,
+   "per_week": 10.8,
+   "first_half": 47,
+   "second_half": 82,
    "direction": "rising",
    "weekly": [
+    9,
+    4,
+    11,
+    9,
     8,
-    5,
-    7,
-    13,
     6,
+    11,
     7,
-    12,
-    3,
-    13,
-    15,
+    19,
     5,
-    13
+    11,
+    29
    ]
   },
   "cve": {
-   "total": 3040,
-   "per_week": 246.2,
-   "first_half": 644,
-   "second_half": 2311,
+   "total": 3109,
+   "per_week": 252.0,
+   "first_half": 632,
+   "second_half": 2392,
    "direction": "rising",
    "weekly": [
-    141,
-    118,
-    155,
-    90,
-    79,
+    156,
+    104,
+    146,
+    83,
+    82,
     61,
-    129,
-    13,
-    301,
-    414,
-    828,
-    626
+    119,
+    32,
+    335,
+    427,
+    845,
+    634
    ]
   },
   "epss": {
    "threshold": 0.1,
    "likely": 20,
-   "share_pct": 0.7,
+   "share_pct": 0.6,
    "top": [
     {
      "cve": "CVE-2026-142748",
-     "epss": 0.99992,
-     "pct": 0.9999,
+     "epss": 0.99986,
+     "pct": 0.9998,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
      "kev": true,
      "title": "CVE-2026-142748 \u00b7 Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability \u00b7 used in ransomware"
@@ -365,6 +365,14 @@
      "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
     },
     {
+     "cve": "CVE-2026-105519",
+     "epss": 0.95761,
+     "pct": 0.9987,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "kev": true,
+     "title": "CVE-2026-105519 \u00b7 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+    },
+    {
      "cve": "CVE-2022-0342",
      "epss": 0.94874,
      "pct": 0.9986,
@@ -373,20 +381,12 @@
      "title": "CVE-2022-0342 \u00b7 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability"
     },
     {
-     "cve": "CVE-2026-105519",
-     "epss": 0.87938,
-     "pct": 0.9977,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "cve": "CVE-2026-123903",
+     "epss": 0.8524,
+     "pct": 0.9972,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
      "kev": true,
-     "title": "CVE-2026-105519 \u00b7 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
-    },
-    {
-     "cve": "CVE-2026-40217",
-     "epss": 0.84032,
-     "pct": 0.997,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-     "kev": true,
-     "title": "CVE-2026-40217 \u00b7 BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability"
+     "title": "CVE-2026-123903 \u00b7 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability"
     }
    ]
   }
