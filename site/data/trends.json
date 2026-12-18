@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:27:41Z",
+ "generated_at": "2026-12-18T05:51:51Z",
  "window": {
   "start": "2026-09-19",
   "end": "2026-12-17",
@@ -16,7 +16,7 @@
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (108 \u2192 357); Brain cipher (11 \u2192 46); m3rx (7 \u2192 35); Rhysida (14 \u2192 42)."
+   "text": "Climbing: n0n (108 \u2192 357); Brain cipher (11 \u2192 46); Rhysida (14 \u2192 42); m3rx (7 \u2192 35)."
   },
   {
    "key": "churn",
@@ -166,17 +166,6 @@
     "attack_url": null
    },
    {
-    "name": "m3rx",
-    "periods": [
-     7,
-     0,
-     35
-    ],
-    "total": 42,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "Rhysida",
     "periods": [
      14,
@@ -184,6 +173,17 @@
      42
     ],
     "total": 79,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
+    "name": "m3rx",
+    "periods": [
+     7,
+     0,
+     35
+    ],
+    "total": 42,
     "attack_id": null,
     "attack_url": null
    }
