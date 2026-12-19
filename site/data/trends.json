@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T21:53:06Z",
+ "generated_at": "2026-12-19T01:13:16Z",
  "window": {
-  "start": "2026-09-19",
-  "end": "2026-12-17",
+  "start": "2026-09-20",
+  "end": "2026-12-18",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,078 \u2192 1,269 \u2192 1,907 per 30 days (+77%)."
+   "text": "Extortion claims went 1,091 \u2192 1,312 \u2192 1,996 per 30 days (+83%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 39% of claims and the top 10 post 50%, out of 138 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 139 \u2192 124 \u2192 142, Qilin 86 \u2192 107 \u2192 97)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 139 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 139 \u2192 129 \u2192 137, Qilin 95 \u2192 100 \u2192 95)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (108 \u2192 357); Brain cipher (11 \u2192 46); m3rx (7 \u2192 35); Rhysida (14 \u2192 42)."
+   "text": "Climbing: n0n (116 \u2192 329); Brain cipher (11 \u2192 46); Rhysida (13 \u2192 44); m3rx (7 \u2192 35)."
   },
   {
    "key": "churn",
@@ -24,11 +24,11 @@
   },
   {
    "key": "rhythm",
-   "text": "Wednesdays average 73 posts and Saturdays 22. Posting is batched, so compare weeks rather than days."
+   "text": "Wednesdays average 73 posts and Sundays 23. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 262 a week (rising)."
+   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 264 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,50 +48,50 @@
   }
  ],
  "claims": {
-  "total": 4254,
+  "total": 4399,
   "period_days": 30,
   "periods": [
-   1078,
-   1269,
-   1907
+   1091,
+   1312,
+   1996
   ],
-  "change_pct": 77,
+  "change_pct": 83,
   "surger": null,
   "periods_ex_surger": [
-   1078,
-   1269,
-   1907
+   1091,
+   1312,
+   1996
   ],
-  "change_pct_ex_surger": 77,
+  "change_pct_ex_surger": 83,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-01",
-    "2026-10-08",
-    "2026-10-15",
-    "2026-10-22",
-    "2026-10-29",
-    "2026-11-05",
-    "2026-11-12",
-    "2026-11-19",
-    "2026-11-26",
-    "2026-12-03",
-    "2026-12-10",
-    "2026-12-17"
+    "2026-10-02",
+    "2026-10-09",
+    "2026-10-16",
+    "2026-10-23",
+    "2026-10-30",
+    "2026-11-06",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-11",
+    "2026-12-18"
    ],
    "all": [
-    291,
-    207,
-    299,
-    248,
-    277,
-    255,
-    335,
-    373,
-    325,
-    348,
-    549,
-    573
+    306,
+    213,
+    328,
+    231,
+    270,
+    235,
+    360,
+    370,
+    307,
+    473,
+    451,
+    675
    ],
    "ex_surger": null
   },
@@ -100,20 +100,20 @@
    "Tuesday": 49.2,
    "Wednesday": 72.9,
    "Thursday": 46.2,
-   "Friday": 49.7,
-   "Saturday": 22.2,
+   "Friday": 57.8,
+   "Saturday": 23.2,
    "Sunday": 22.9
   },
-  "top5_share": 39,
-  "top10_share": 50,
-  "groups_active": 138,
+  "top5_share": 41,
+  "top10_share": 51,
+  "groups_active": 139,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
      139,
-     124,
-     142
+     129,
+     137
     ],
     "total": 405,
     "attack_id": "G1058",
@@ -122,33 +122,33 @@
    {
     "name": "Qilin",
     "periods": [
-     86,
-     107,
-     97
+     95,
+     100,
+     95
     ],
     "total": 290,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
    {
-    "name": "INC Ransom",
+    "name": "Bavacai",
     "periods": [
-     37,
-     56,
-     48
+     0,
+     0,
+     259
     ],
-    "total": 141,
-    "attack_id": "G1032",
-    "attack_url": "https://attack.mitre.org/groups/G1032"
+    "total": 259,
+    "attack_id": null,
+    "attack_url": null
    }
   ],
   "rising": [
    {
     "name": "n0n",
     "periods": [
-     108,
-     247,
-     357
+     116,
+     267,
+     329
     ],
     "total": 712,
     "attack_id": null,
@@ -166,6 +166,17 @@
     "attack_url": null
    },
    {
+    "name": "Rhysida",
+    "periods": [
+     13,
+     25,
+     44
+    ],
+    "total": 82,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "m3rx",
     "periods": [
      7,
@@ -173,17 +184,6 @@
      35
     ],
     "total": 42,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
-    "name": "Rhysida",
-    "periods": [
-     14,
-     23,
-     42
-    ],
-    "total": 79,
     "attack_id": null,
     "attack_url": null
    }
@@ -194,9 +194,9 @@
     "periods": [
      0,
      0,
-     130
+     259
     ],
-    "total": 130,
+    "total": 259,
     "attack_id": null,
     "attack_url": null
    },
@@ -216,9 +216,9 @@
     "periods": [
      0,
      0,
-     34
+     35
     ],
-    "total": 34,
+    "total": 35,
     "attack_id": null,
     "attack_url": null
    },
@@ -271,8 +271,8 @@
    {
     "name": "Storm",
     "periods": [
-     25,
-     3,
+     28,
+     0,
      0
     ],
     "total": 28,
@@ -282,11 +282,11 @@
    {
     "name": "Audit team",
     "periods": [
-     12,
+     11,
      14,
      0
     ],
-    "total": 26,
+    "total": 25,
     "attack_id": null,
     "attack_url": null
    }
@@ -294,45 +294,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 137,
-   "per_week": 10.8,
-   "first_half": 45,
-   "second_half": 85,
+   "total": 147,
+   "per_week": 11.4,
+   "first_half": 43,
+   "second_half": 94,
    "direction": "rising",
    "weekly": [
-    8,
-    8,
     7,
+    6,
+    9,
     8,
     10,
-    4,
-    11,
-    7,
-    19,
+    3,
+    12,
+    9,
+    18,
     6,
-    14,
-    28
+    12,
+    37
    ]
   },
   "cve": {
-   "total": 3224,
-   "per_week": 262.2,
-   "first_half": 627,
-   "second_half": 2520,
+   "total": 3283,
+   "per_week": 264.3,
+   "first_half": 600,
+   "second_half": 2572,
    "direction": "rising",
    "weekly": [
-    150,
-    167,
-    97,
-    78,
-    79,
-    56,
-    114,
-    49,
-    456,
-    378,
-    889,
-    634
+    137,
+    158,
+    87,
+    77,
+    102,
+    39,
+    118,
+    50,
+    489,
+    408,
+    877,
+    630
    ]
   },
   "epss": {
@@ -342,15 +342,15 @@
    "top": [
     {
      "cve": "CVE-2022-0342",
-     "epss": 0.99931,
-     "pct": 0.9997,
+     "epss": 0.99832,
+     "pct": 0.9996,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
      "kev": true,
      "title": "CVE-2022-0342 \u00b7 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability"
     },
     {
      "cve": "CVE-2026-142748",
-     "epss": 0.99797,
+     "epss": 0.99808,
      "pct": 0.9996,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
      "kev": true,
@@ -358,27 +358,27 @@
     },
     {
      "cve": "CVE-2025-29927",
-     "epss": 0.99208,
+     "epss": 0.99484,
      "pct": 0.9994,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
      "kev": true,
      "title": "CVE-2025-29927 \u00b7 Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability"
     },
     {
-     "cve": "CVE-2025-4123",
-     "epss": 0.98807,
-     "pct": 0.9993,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-     "kev": true,
-     "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
-    },
-    {
      "cve": "CVE-2026-105519",
-     "epss": 0.98573,
-     "pct": 0.9992,
+     "epss": 0.9918,
+     "pct": 0.9993,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
      "kev": true,
      "title": "CVE-2026-105519 \u00b7 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+    },
+    {
+     "cve": "CVE-2025-4123",
+     "epss": 0.98702,
+     "pct": 0.9992,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+     "kev": true,
+     "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
     },
     {
      "cve": "CVE-2026-123903",
