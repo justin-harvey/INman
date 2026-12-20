@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:58:54Z",
+ "generated_at": "2026-12-20T23:26:52Z",
  "window": {
   "start": "2026-09-21",
   "end": "2026-12-19",
@@ -245,7 +245,7 @@
     "attack_url": null
    },
    {
-    "name": "ven0m",
+    "name": "Shard",
     "periods": [
      0,
      0,
@@ -326,10 +326,10 @@
    ]
   },
   "cve": {
-   "total": 3283,
-   "per_week": 263.5,
+   "total": 3284,
+   "per_week": 263.6,
    "first_half": 618,
-   "second_half": 2544,
+   "second_half": 2545,
    "direction": "rising",
    "weekly": [
     127,
@@ -343,7 +343,7 @@
     418,
     414,
     901,
-    575
+    576
    ]
   },
   "epss": {
