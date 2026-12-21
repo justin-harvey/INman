@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-20T23:26:52Z",
+ "generated_at": "2026-12-21T02:37:09Z",
  "window": {
-  "start": "2026-09-21",
-  "end": "2026-12-19",
+  "start": "2026-09-22",
+  "end": "2026-12-20",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,113 \u2192 1,321 \u2192 2,002 per 30 days (+80%)."
+   "text": "Extortion claims went 1,116 \u2192 1,319 \u2192 1,971 per 30 days (+77%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 139 active groups. The Gentlemen and Bavacai are the steady leaders (The Gentlemen 141 \u2192 128 \u2192 136, Bavacai 0 \u2192 0 \u2192 293)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 137 active groups. The Gentlemen and Bavacai are the steady leaders (The Gentlemen 124 \u2192 127 \u2192 136, Bavacai 0 \u2192 0 \u2192 293)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (123 \u2192 328); Brain cipher (11 \u2192 46); m3rx (7 \u2192 35); Rhysida (13 \u2192 41)."
+   "text": "Climbing: n0n (131 \u2192 325); m3rx (7 \u2192 35); Brain cipher (19 \u2192 46); Rhysida (13 \u2192 39)."
   },
   {
    "key": "churn",
@@ -24,15 +24,15 @@
   },
   {
    "key": "rhythm",
-   "text": "Wednesdays average 73 posts and Sundays 24. Posting is batched, so compare weeks rather than days."
+   "text": "Wednesdays average 73 posts and Sundays 23. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 264 a week (rising)."
+   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 270 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 19 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-142748 (100%, on CISA list), CVE-2022-0342 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list)."
+   "text": "At least 19 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (100%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,74 +48,74 @@
   }
  ],
  "claims": {
-  "total": 4436,
+  "total": 4406,
   "period_days": 30,
   "periods": [
-   1113,
-   1321,
-   2002
+   1116,
+   1319,
+   1971
   ],
-  "change_pct": 80,
+  "change_pct": 77,
   "surger": null,
   "periods_ex_surger": [
-   1113,
-   1321,
-   2002
+   1116,
+   1319,
+   1971
   ],
-  "change_pct_ex_surger": 80,
+  "change_pct_ex_surger": 77,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-03",
-    "2026-10-10",
-    "2026-10-17",
-    "2026-10-24",
-    "2026-10-31",
-    "2026-11-07",
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-28",
-    "2026-12-05",
-    "2026-12-12",
-    "2026-12-19"
+    "2026-10-04",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
    ],
    "all": [
-    289,
-    222,
-    327,
+    250,
     236,
-    268,
+    322,
+    239,
     259,
-    332,
-    376,
+    258,
+    336,
+    370,
     303,
-    472,
-    483,
-    677
+    489,
+    480,
+    663
    ],
    "ex_surger": null
   },
   "weekday_avg": {
-   "Monday": 67.9,
+   "Monday": 69.9,
    "Tuesday": 49.2,
    "Wednesday": 72.9,
    "Thursday": 46.2,
    "Friday": 57.8,
    "Saturday": 25.3,
-   "Sunday": 23.7
+   "Sunday": 22.9
   },
   "top5_share": 41,
   "top10_share": 51,
-  "groups_active": 139,
+  "groups_active": 137,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     141,
-     128,
+     124,
+     127,
      136
     ],
-    "total": 405,
+    "total": 387,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
@@ -133,11 +133,11 @@
    {
     "name": "Qilin",
     "periods": [
-     92,
+     90,
      99,
-     96
+     97
     ],
-    "total": 287,
+    "total": 286,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    }
@@ -146,22 +146,11 @@
    {
     "name": "n0n",
     "periods": [
-     123,
-     261,
-     328
+     131,
+     256,
+     325
     ],
     "total": 712,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
-    "name": "Brain cipher",
-    "periods": [
-     11,
-     24,
-     46
-    ],
-    "total": 81,
     "attack_id": null,
     "attack_url": null
    },
@@ -177,11 +166,22 @@
     "attack_url": null
    },
    {
+    "name": "Brain cipher",
+    "periods": [
+     19,
+     16,
+     46
+    ],
+    "total": 81,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
     "name": "Rhysida",
     "periods": [
      13,
-     28,
-     41
+     30,
+     39
     ],
     "total": 82,
     "attack_id": null,
@@ -205,9 +205,9 @@
     "periods": [
      0,
      0,
-     113
+     116
     ],
-    "total": 113,
+    "total": 116,
     "attack_id": null,
     "attack_url": null
    },
@@ -234,24 +234,24 @@
     "attack_url": null
    },
    {
-    "name": "Gorgona",
+    "name": "ven0m",
     "periods": [
      0,
      0,
-     14
+     19
     ],
-    "total": 14,
+    "total": 19,
     "attack_id": null,
     "attack_url": null
    },
    {
-    "name": "Shard",
+    "name": "Sanguis",
     "periods": [
      0,
      0,
-     13
+     15
     ],
-    "total": 13,
+    "total": 15,
     "attack_id": null,
     "attack_url": null
    }
@@ -282,11 +282,11 @@
    {
     "name": "Storm",
     "periods": [
-     28,
+     25,
      0,
      0
     ],
-    "total": 28,
+    "total": 25,
     "attack_id": null,
     "attack_url": null
    },
@@ -305,14 +305,14 @@
  },
  "vulns": {
   "kev": {
-   "total": 147,
-   "per_week": 11.4,
-   "first_half": 43,
+   "total": 146,
+   "per_week": 11.2,
+   "first_half": 41,
    "second_half": 94,
    "direction": "rising",
    "weekly": [
-    7,
     6,
+    5,
     9,
     8,
     10,
@@ -326,24 +326,24 @@
    ]
   },
   "cve": {
-   "total": 3284,
-   "per_week": 263.6,
-   "first_half": 618,
-   "second_half": 2545,
+   "total": 3372,
+   "per_week": 269.7,
+   "first_half": 603,
+   "second_half": 2633,
    "direction": "rising",
    "weekly": [
-    127,
+    111,
     158,
-    87,
-    77,
-    102,
-    67,
-    90,
-    146,
-    418,
-    414,
-    901,
-    576
+    86,
+    81,
+    98,
+    69,
+    88,
+    173,
+    440,
+    420,
+    888,
+    624
    ]
   },
   "epss": {
@@ -351,6 +351,14 @@
    "likely": 19,
    "share_pct": 0.6,
    "top": [
+    {
+     "cve": "CVE-2022-0342",
+     "epss": 0.99844,
+     "pct": 0.9996,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+     "kev": true,
+     "title": "CVE-2022-0342 \u00b7 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+    },
     {
      "cve": "CVE-2026-142748",
      "epss": 0.9984,
@@ -360,17 +368,9 @@
      "title": "CVE-2026-142748 \u00b7 Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability \u00b7 used in ransomware"
     },
     {
-     "cve": "CVE-2022-0342",
-     "epss": 0.99784,
-     "pct": 0.9996,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-     "kev": true,
-     "title": "CVE-2022-0342 \u00b7 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability"
-    },
-    {
      "cve": "CVE-2025-29927",
-     "epss": 0.99484,
-     "pct": 0.9994,
+     "epss": 0.99705,
+     "pct": 0.9995,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
      "kev": true,
      "title": "CVE-2025-29927 \u00b7 Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability"
@@ -385,8 +385,8 @@
     },
     {
      "cve": "CVE-2025-4123",
-     "epss": 0.98702,
-     "pct": 0.9992,
+     "epss": 0.9881,
+     "pct": 0.9993,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
      "kev": true,
      "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
