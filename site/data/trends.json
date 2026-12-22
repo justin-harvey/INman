@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-21T19:47:31Z",
+ "generated_at": "2026-12-22T02:04:37Z",
  "window": {
-  "start": "2026-09-22",
-  "end": "2026-12-20",
+  "start": "2026-09-23",
+  "end": "2026-12-21",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,116 \u2192 1,319 \u2192 1,971 per 30 days (+77%)."
+   "text": "Extortion claims went 1,126 \u2192 1,307 \u2192 2,045 per 30 days (+82%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 41% of claims and the top 10 post 51%, out of 137 active groups. The Gentlemen and Bavacai are the steady leaders (The Gentlemen 124 \u2192 127 \u2192 136, Bavacai 0 \u2192 0 \u2192 293)."
+   "text": "The top 5 groups post 41% of claims and the top 10 post 52%, out of 137 active groups. The Gentlemen and Bavacai are the steady leaders (The Gentlemen 124 \u2192 127 \u2192 136, Bavacai 0 \u2192 0 \u2192 293)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (131 \u2192 325); m3rx (7 \u2192 35); Brain cipher (19 \u2192 46); Rhysida (13 \u2192 39)."
+   "text": "Climbing: n0n (139 \u2192 345); Rhysida (14 \u2192 45); m3rx (7 \u2192 35); Brain cipher (19 \u2192 46)."
   },
   {
    "key": "churn",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 270 a week (rising)."
+   "text": "CISA added about 11 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 276 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,56 +48,56 @@
   }
  ],
  "claims": {
-  "total": 4406,
+  "total": 4478,
   "period_days": 30,
   "periods": [
-   1116,
-   1319,
-   1971
+   1126,
+   1307,
+   2045
   ],
-  "change_pct": 77,
+  "change_pct": 82,
   "surger": null,
   "periods_ex_surger": [
-   1116,
-   1319,
-   1971
+   1126,
+   1307,
+   2045
   ],
-  "change_pct_ex_surger": 77,
+  "change_pct_ex_surger": 82,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-04",
-    "2026-10-11",
-    "2026-10-18",
-    "2026-10-25",
-    "2026-11-01",
-    "2026-11-08",
-    "2026-11-15",
-    "2026-11-22",
-    "2026-11-29",
-    "2026-12-06",
-    "2026-12-13",
-    "2026-12-20"
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21"
    ],
    "all": [
-    250,
-    236,
-    322,
-    239,
-    259,
-    258,
-    336,
-    370,
-    303,
-    489,
-    480,
-    663
+    219,
+    278,
+    263,
+    285,
+    240,
+    331,
+    340,
+    317,
+    269,
+    524,
+    458,
+    705
    ],
    "ex_surger": null
   },
   "weekday_avg": {
-   "Monday": 69.9,
-   "Tuesday": 49.2,
+   "Monday": 71.9,
+   "Tuesday": 51.2,
    "Wednesday": 72.9,
    "Thursday": 46.2,
    "Friday": 57.8,
@@ -105,7 +105,7 @@
    "Sunday": 22.9
   },
   "top5_share": 41,
-  "top10_share": 51,
+  "top10_share": 52,
   "groups_active": 137,
   "steady": [
    {
@@ -134,10 +134,10 @@
     "name": "Qilin",
     "periods": [
      90,
-     99,
-     97
+     97,
+     98
     ],
-    "total": 286,
+    "total": 285,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    }
@@ -146,11 +146,22 @@
    {
     "name": "n0n",
     "periods": [
-     131,
-     256,
-     325
+     139,
+     248,
+     345
     ],
-    "total": 712,
+    "total": 732,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
+    "name": "Rhysida",
+    "periods": [
+     14,
+     29,
+     45
+    ],
+    "total": 88,
     "attack_id": null,
     "attack_url": null
    },
@@ -175,17 +186,6 @@
     "total": 81,
     "attack_id": null,
     "attack_url": null
-   },
-   {
-    "name": "Rhysida",
-    "periods": [
-     13,
-     30,
-     39
-    ],
-    "total": 82,
-    "attack_id": null,
-    "attack_url": null
    }
   ],
   "new": [
@@ -205,9 +205,9 @@
     "periods": [
      0,
      0,
-     116
+     146
     ],
-    "total": 116,
+    "total": 146,
     "attack_id": null,
     "attack_url": null
    },
@@ -216,9 +216,9 @@
     "periods": [
      0,
      0,
-     35
+     36
     ],
-    "total": 35,
+    "total": 36,
     "attack_id": null,
     "attack_url": null
    },
@@ -293,11 +293,11 @@
    {
     "name": "Audit team",
     "periods": [
-     9,
+     7,
      14,
      0
     ],
-    "total": 23,
+    "total": 21,
     "attack_id": null,
     "attack_url": null
    }
@@ -305,45 +305,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 146,
+   "total": 142,
    "per_week": 11.2,
-   "first_half": 41,
-   "second_half": 94,
+   "first_half": 45,
+   "second_half": 90,
    "direction": "rising",
    "weekly": [
     6,
     5,
     9,
-    8,
     10,
-    3,
-    12,
-    9,
+    8,
+    7,
+    8,
+    11,
     18,
-    6,
-    12,
+    5,
+    11,
     37
    ]
   },
   "cve": {
-   "total": 3375,
-   "per_week": 269.9,
-   "first_half": 603,
-   "second_half": 2636,
+   "total": 3423,
+   "per_week": 275.6,
+   "first_half": 585,
+   "second_half": 2722,
    "direction": "rising",
    "weekly": [
-    111,
-    158,
-    86,
-    81,
-    98,
-    69,
-    88,
-    173,
-    440,
-    420,
-    888,
-    627
+    100,
+    162,
+    106,
+    94,
+    62,
+    61,
+    84,
+    221,
+    450,
+    405,
+    952,
+    610
    ]
   },
   "epss": {
@@ -393,7 +393,7 @@
     },
     {
      "cve": "CVE-2026-123903",
-     "epss": 0.85561,
+     "epss": 0.86046,
      "pct": 0.9973,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
      "kev": true,
