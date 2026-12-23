@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:30:27Z",
+ "generated_at": "2026-12-23T21:31:05Z",
  "window": {
   "start": "2026-09-24",
   "end": "2026-12-22",
@@ -326,10 +326,10 @@
    ]
   },
   "cve": {
-   "total": 3553,
-   "per_week": 286.2,
+   "total": 3555,
+   "per_week": 286.3,
    "first_half": 632,
-   "second_half": 2802,
+   "second_half": 2804,
    "direction": "rising",
    "weekly": [
     118,
@@ -343,7 +343,7 @@
     414,
     828,
     627,
-    619
+    621
    ]
   },
   "epss": {
