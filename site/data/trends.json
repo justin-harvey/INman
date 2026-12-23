@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:03:10Z",
+ "generated_at": "2026-12-23T16:30:27Z",
  "window": {
   "start": "2026-09-24",
   "end": "2026-12-22",
@@ -8,11 +8,11 @@
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,132 \u2192 1,271 \u2192 2,143 per 30 days (+89%)."
+   "text": "Extortion claims went 1,132 \u2192 1,271 \u2192 2,145 per 30 days (+89%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 42% of claims and the top 10 post 53%, out of 138 active groups. Bavacai and Qilin are the steady leaders (Bavacai 0 \u2192 0 \u2192 293, Qilin 102 \u2192 86 \u2192 97)."
+   "text": "The top 5 groups post 42% of claims and the top 10 post 53%, out of 139 active groups. Bavacai and Qilin are the steady leaders (Bavacai 0 \u2192 0 \u2192 293, Qilin 102 \u2192 86 \u2192 97)."
   },
   {
    "key": "rising",
@@ -48,19 +48,19 @@
   }
  ],
  "claims": {
-  "total": 4546,
+  "total": 4548,
   "period_days": 30,
   "periods": [
    1132,
    1271,
-   2143
+   2145
   ],
   "change_pct": 89,
   "surger": null,
   "periods_ex_surger": [
    1132,
    1271,
-   2143
+   2145
   ],
   "change_pct_ex_surger": 89,
   "surger_peaks": [],
@@ -91,22 +91,22 @@
     266,
     533,
     492,
-    736
+    738
    ],
    "ex_surger": null
   },
   "weekday_avg": {
-   "Monday": 71.9,
+   "Monday": 72.0,
    "Tuesday": 55.9,
    "Wednesday": 75.3,
    "Thursday": 46.2,
    "Friday": 57.8,
    "Saturday": 25.3,
-   "Sunday": 22.9
+   "Sunday": 23.0
   },
   "top5_share": 42,
   "top10_share": 53,
-  "groups_active": 138,
+  "groups_active": 139,
   "steady": [
    {
     "name": "Bavacai",
