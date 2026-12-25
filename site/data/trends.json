@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-24T21:28:43Z",
+ "generated_at": "2026-12-25T01:44:51Z",
  "window": {
-  "start": "2026-09-25",
-  "end": "2026-12-23",
+  "start": "2026-09-26",
+  "end": "2026-12-24",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,117 \u2192 1,324 \u2192 2,138 per 30 days (+91%)."
+   "text": "Extortion claims went 1,126 \u2192 1,339 \u2192 2,137 per 30 days (+90%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 42% of claims and the top 10 post 53%, out of 140 active groups. Bavacai and Qilin are the steady leaders (Bavacai 0 \u2192 0 \u2192 293, Qilin 100 \u2192 86 \u2192 97)."
+   "text": "The top 5 groups post 42% of claims and the top 10 post 53%, out of 141 active groups. Bavacai and Qilin are the steady leaders (Bavacai 0 \u2192 0 \u2192 294, Qilin 104 \u2192 84 \u2192 96)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (148 \u2192 339); The Gentlemen (124 \u2192 209); Brain cipher (18 \u2192 51); Rhysida (14 \u2192 45)."
+   "text": "Climbing: n0n (154 \u2192 339); The Gentlemen (123 \u2192 210); Brain cipher (18 \u2192 51); Rhysida (14 \u2192 45)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and Alduin); killsec3, Krybit and Storm went quiet."
+   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and Alduin); Safepay, killsec3 and Krybit went quiet."
   },
   {
    "key": "rhythm",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 298 a week (rising)."
+   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 303 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,50 +48,50 @@
   }
  ],
  "claims": {
-  "total": 4579,
+  "total": 4602,
   "period_days": 30,
   "periods": [
-   1117,
-   1324,
-   2138
+   1126,
+   1339,
+   2137
   ],
-  "change_pct": 91,
+  "change_pct": 90,
   "surger": null,
   "periods_ex_surger": [
-   1117,
-   1324,
-   2138
+   1126,
+   1339,
+   2137
   ],
-  "change_pct_ex_surger": 91,
+  "change_pct_ex_surger": 90,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-07",
-    "2026-10-14",
-    "2026-10-21",
-    "2026-10-28",
-    "2026-11-04",
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-12-02",
-    "2026-12-09",
-    "2026-12-16",
-    "2026-12-23"
+    "2026-10-08",
+    "2026-10-15",
+    "2026-10-22",
+    "2026-10-29",
+    "2026-11-05",
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-26",
+    "2026-12-03",
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-24"
    ],
    "all": [
-    212,
-    273,
-    266,
-    282,
-    261,
-    358,
-    328,
-    336,
-    331,
-    502,
-    530,
-    640
+    207,
+    299,
+    248,
+    277,
+    255,
+    335,
+    373,
+    325,
+    348,
+    549,
+    573,
+    539
    ],
    "ex_surger": null
   },
@@ -99,34 +99,34 @@
    "Monday": 72.0,
    "Tuesday": 55.9,
    "Wednesday": 74.8,
-   "Thursday": 47.0,
-   "Friday": 57.8,
+   "Thursday": 46.5,
+   "Friday": 61.2,
    "Saturday": 25.3,
    "Sunday": 23.0
   },
   "top5_share": 42,
   "top10_share": 53,
-  "groups_active": 140,
+  "groups_active": 141,
   "steady": [
    {
     "name": "Bavacai",
     "periods": [
      0,
      0,
-     293
+     294
     ],
-    "total": 293,
+    "total": 294,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Qilin",
     "periods": [
-     100,
-     86,
-     97
+     104,
+     84,
+     96
     ],
-    "total": 283,
+    "total": 284,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -146,8 +146,8 @@
    {
     "name": "n0n",
     "periods": [
-     148,
-     267,
+     154,
+     261,
      339
     ],
     "total": 754,
@@ -157,9 +157,9 @@
    {
     "name": "The Gentlemen",
     "periods": [
-     124,
+     123,
      137,
-     209
+     210
     ],
     "total": 470,
     "attack_id": "G1058",
@@ -180,10 +180,10 @@
     "name": "Rhysida",
     "periods": [
      14,
-     30,
+     31,
      45
     ],
-    "total": 89,
+    "total": 90,
     "attack_id": null,
     "attack_url": null
    }
@@ -194,9 +194,9 @@
     "periods": [
      0,
      0,
-     293
+     294
     ],
-    "total": 293,
+    "total": 294,
     "attack_id": null,
     "attack_url": null
    },
@@ -249,14 +249,25 @@
     "periods": [
      0,
      0,
-     15
+     16
     ],
-    "total": 15,
+    "total": 16,
     "attack_id": null,
     "attack_url": null
    }
   ],
   "quiet": [
+   {
+    "name": "Safepay",
+    "periods": [
+     25,
+     39,
+     0
+    ],
+    "total": 64,
+    "attack_id": null,
+    "attack_url": null
+   },
    {
     "name": "killsec3",
     "periods": [
@@ -305,45 +316,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 146,
-   "per_week": 11.6,
-   "first_half": 49,
+   "total": 143,
+   "per_week": 11.5,
+   "first_half": 48,
    "second_half": 90,
    "direction": "rising",
    "weekly": [
-    4,
-    11,
-    9,
     8,
-    6,
+    7,
+    8,
+    10,
+    4,
     11,
     7,
     19,
-    5,
-    11,
-    29,
-    19
+    6,
+    14,
+    28,
+    16
    ]
   },
   "cve": {
-   "total": 3719,
-   "per_week": 297.8,
-   "first_half": 595,
-   "second_half": 2978,
+   "total": 3752,
+   "per_week": 303.1,
+   "first_half": 591,
+   "second_half": 3046,
    "direction": "rising",
    "weekly": [
-    104,
-    146,
-    83,
-    82,
-    61,
-    119,
-    32,
-    335,
-    427,
-    845,
-    636,
-    703
+    167,
+    97,
+    78,
+    79,
+    56,
+    114,
+    49,
+    456,
+    378,
+    889,
+    637,
+    637
    ]
   },
   "epss": {
@@ -393,8 +404,8 @@
     },
     {
      "cve": "CVE-2026-123903",
-     "epss": 0.86046,
-     "pct": 0.9974,
+     "epss": 0.83586,
+     "pct": 0.9969,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
      "kev": true,
      "title": "CVE-2026-123903 \u00b7 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability"
