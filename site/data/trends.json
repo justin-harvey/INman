@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:22:30Z",
+ "generated_at": "2026-12-29T20:25:58Z",
  "window": {
   "start": "2026-09-30",
   "end": "2026-12-28",
@@ -32,7 +32,7 @@
   },
   {
    "key": "epss",
-   "text": "At least 22 new high and critical CVEs (0.6%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-105519 (100%, on CISA list), CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list)."
+   "text": "At least 21 new high and critical CVEs (0.5%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-105519 (100%, on CISA list), CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -315,10 +315,10 @@
    ]
   },
   "cve": {
-   "total": 3926,
-   "per_week": 320.9,
+   "total": 3927,
+   "per_week": 321.0,
    "first_half": 569,
-   "second_half": 3282,
+   "second_half": 3283,
    "direction": "rising",
    "weekly": [
     162,
@@ -332,13 +332,13 @@
     405,
     952,
     613,
-    641
+    642
    ]
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 22,
-   "share_pct": 0.6,
+   "likely": 21,
+   "share_pct": 0.5,
    "top": [
     {
      "cve": "CVE-2026-105519",
