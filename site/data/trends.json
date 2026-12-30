@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:31:46Z",
+ "generated_at": "2026-12-30T22:26:43Z",
  "window": {
   "start": "2026-10-01",
   "end": "2026-12-29",
@@ -20,7 +20,7 @@
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and Alduin); Pixelleaks, Krybit and Audit team went quiet."
+   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and m3rx); Pixelleaks, Krybit and Audit team went quiet."
   },
   {
    "key": "rhythm",
@@ -212,7 +212,7 @@
     "attack_url": null
    },
    {
-    "name": "Alduin",
+    "name": "m3rx",
     "periods": [
      0,
      0,
@@ -223,7 +223,7 @@
     "attack_url": null
    },
    {
-    "name": "m3rx",
+    "name": "Alduin",
     "periods": [
      0,
      0,
@@ -315,10 +315,10 @@
    ]
   },
   "cve": {
-   "total": 4012,
-   "per_week": 327.6,
+   "total": 4013,
+   "per_week": 327.7,
    "first_half": 527,
-   "second_half": 3404,
+   "second_half": 3405,
    "direction": "rising",
    "weekly": [
     155,
@@ -332,7 +332,7 @@
     828,
     627,
     621,
-    613
+    614
    ]
   },
   "epss": {
