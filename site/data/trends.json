@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-29T20:25:58Z",
+ "generated_at": "2026-12-30T01:33:51Z",
  "window": {
-  "start": "2026-09-30",
-  "end": "2026-12-28",
+  "start": "2026-10-01",
+  "end": "2026-12-29",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,098 \u2192 1,333 \u2192 2,224 per 30 days (+103%)."
+   "text": "Extortion claims went 1,105 \u2192 1,304 \u2192 2,252 per 30 days (+104%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 42% of claims and the top 10 post 52%, out of 147 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 146 \u2192 119 \u2192 205, Qilin 104 \u2192 83 \u2192 109)."
+   "text": "The top 5 groups post 42% of claims and the top 10 post 53%, out of 146 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 146 \u2192 116 \u2192 205, Qilin 115 \u2192 77 \u2192 110)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (151 \u2192 315); Brain cipher (10 \u2192 51); Rhysida (21 \u2192 41); Play (21 \u2192 36)."
+   "text": "Climbing: n0n (151 \u2192 328); Brain cipher (10 \u2192 51); Rhysida (21 \u2192 42); Play (18 \u2192 36)."
   },
   {
    "key": "churn",
-   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and m3rx); Pixelleaks, Krybit and Audit team went quiet."
+   "text": "6 groups posted only in the last 30 days (Bavacai, 2027 dataleaks and Alduin); Pixelleaks, Krybit and Audit team went quiet."
   },
   {
    "key": "rhythm",
-   "text": "Wednesdays average 75 posts and Sundays 20. Posting is batched, so compare weeks rather than days."
+   "text": "Wednesdays average 78 posts and Sundays 20. Posting is batched, so compare weeks rather than days."
   },
   {
    "key": "vulns",
-   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 321 a week (rising)."
+   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 323 a week (rising)."
   },
   {
    "key": "epss",
-   "text": "At least 21 new high and critical CVEs (0.5%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2026-105519 (100%, on CISA list), CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list)."
+   "text": "At least 21 new high and critical CVEs (0.5%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -48,85 +48,85 @@
   }
  ],
  "claims": {
-  "total": 4655,
+  "total": 4661,
   "period_days": 30,
   "periods": [
-   1098,
-   1333,
-   2224
+   1105,
+   1304,
+   2252
   ],
-  "change_pct": 103,
+  "change_pct": 104,
   "surger": null,
   "periods_ex_surger": [
-   1098,
-   1333,
-   2224
+   1105,
+   1304,
+   2252
   ],
-  "change_pct_ex_surger": 103,
+  "change_pct_ex_surger": 104,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-12",
-    "2026-10-19",
-    "2026-10-26",
-    "2026-11-02",
-    "2026-11-09",
-    "2026-11-16",
-    "2026-11-23",
-    "2026-11-30",
-    "2026-12-07",
-    "2026-12-14",
-    "2026-12-21",
-    "2026-12-28"
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29"
    ],
    "all": [
-    278,
-    263,
-    285,
-    240,
-    331,
-    340,
-    317,
-    269,
-    524,
-    458,
-    707,
-    480
+    291,
+    241,
+    297,
+    219,
+    393,
+    300,
+    309,
+    266,
+    533,
+    492,
+    738,
+    410
    ],
    "ex_surger": null
   },
   "weekday_avg": {
    "Monday": 71.8,
-   "Tuesday": 55.9,
-   "Wednesday": 74.8,
+   "Tuesday": 54.8,
+   "Wednesday": 78.0,
    "Thursday": 46.5,
    "Friday": 61.0,
    "Saturday": 32.2,
    "Sunday": 20.2
   },
   "top5_share": 42,
-  "top10_share": 52,
-  "groups_active": 147,
+  "top10_share": 53,
+  "groups_active": 146,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
      146,
-     119,
+     116,
      205
     ],
-    "total": 470,
+    "total": 467,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
    {
     "name": "Qilin",
     "periods": [
-     104,
-     83,
-     109
+     115,
+     77,
+     110
     ],
-    "total": 296,
+    "total": 302,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -147,10 +147,10 @@
     "name": "n0n",
     "periods": [
      151,
-     298,
-     315
+     297,
+     328
     ],
-    "total": 764,
+    "total": 776,
     "attack_id": null,
     "attack_url": null
    },
@@ -170,20 +170,20 @@
     "periods": [
      21,
      34,
-     41
+     42
     ],
-    "total": 96,
+    "total": 97,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Play",
     "periods": [
-     21,
+     18,
      17,
      36
     ],
-    "total": 74,
+    "total": 71,
     "attack_id": "G1040",
     "attack_url": "https://attack.mitre.org/groups/G1040"
    }
@@ -212,24 +212,24 @@
     "attack_url": null
    },
    {
-    "name": "m3rx",
-    "periods": [
-     0,
-     0,
-     36
-    ],
-    "total": 36,
-    "attack_id": null,
-    "attack_url": null
-   },
-   {
     "name": "Alduin",
     "periods": [
      0,
      0,
-     36
+     37
     ],
-    "total": 36,
+    "total": 37,
+    "attack_id": null,
+    "attack_url": null
+   },
+   {
+    "name": "m3rx",
+    "periods": [
+     0,
+     0,
+     37
+    ],
+    "total": 37,
     "attack_id": null,
     "attack_url": null
    },
@@ -294,45 +294,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 143,
-   "per_week": 11.5,
-   "first_half": 47,
-   "second_half": 91,
+   "total": 146,
+   "per_week": 11.8,
+   "first_half": 48,
+   "second_half": 94,
    "direction": "rising",
    "weekly": [
-    5,
-    9,
-    10,
-    8,
     7,
-    8,
-    11,
-    18,
+    13,
+    6,
+    7,
+    12,
+    3,
+    13,
+    15,
     5,
-    11,
+    13,
     37,
-    9
+    11
    ]
   },
   "cve": {
-   "total": 3927,
-   "per_week": 321.0,
-   "first_half": 569,
-   "second_half": 3283,
+   "total": 3960,
+   "per_week": 323.2,
+   "first_half": 527,
+   "second_half": 3352,
    "direction": "rising",
    "weekly": [
-    162,
-    106,
-    94,
-    62,
+    155,
+    90,
+    79,
     61,
-    84,
-    221,
-    450,
-    405,
-    952,
-    613,
-    642
+    129,
+    13,
+    301,
+    414,
+    828,
+    627,
+    621,
+    561
    ]
   },
   "epss": {
@@ -340,14 +340,6 @@
    "likely": 21,
    "share_pct": 0.5,
    "top": [
-    {
-     "cve": "CVE-2026-105519",
-     "epss": 0.99906,
-     "pct": 0.9997,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-     "kev": true,
-     "title": "CVE-2026-105519 \u00b7 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
-    },
     {
      "cve": "CVE-2022-0342",
      "epss": 0.99844,
@@ -379,6 +371,14 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
      "kev": true,
      "title": "CVE-2025-4123 \u00b7 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+    },
+    {
+     "cve": "CVE-2026-105519",
+     "epss": 0.98558,
+     "pct": 0.9992,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "kev": true,
+     "title": "CVE-2026-105519 \u00b7 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
     },
     {
      "cve": "CVE-2026-123903",
