@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-31T18:38:24Z",
+ "generated_at": "2027-01-01T00:21:15Z",
  "window": {
-  "start": "2026-10-02",
-  "end": "2026-12-30",
+  "start": "2026-10-03",
+  "end": "2026-12-31",
   "days": 90
  },
  "findings": [
   {
    "key": "growth",
-   "text": "Extortion claims went 1,094 \u2192 1,325 \u2192 2,249 per 30 days (+106%)."
+   "text": "Extortion claims went 1,079 \u2192 1,346 \u2192 2,247 per 30 days (+108%)."
   },
   {
    "key": "concentration",
-   "text": "The top 5 groups post 43% of claims and the top 10 post 53%, out of 150 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 145 \u2192 118 \u2192 203, Qilin 115 \u2192 82 \u2192 109)."
+   "text": "The top 5 groups post 42% of claims and the top 10 post 52%, out of 151 active groups. The Gentlemen and Qilin are the steady leaders (The Gentlemen 140 \u2192 122 \u2192 199, Qilin 122 \u2192 75 \u2192 106)."
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (151 \u2192 333); Brain cipher (10 \u2192 52); Rhysida (22 \u2192 43); Play (18 \u2192 36)."
+   "text": "Climbing: n0n (151 \u2192 332); Brain cipher (10 \u2192 53); Rhysida (20 \u2192 43); INC Ransom (21 \u2192 32)."
   },
   {
    "key": "churn",
@@ -28,7 +28,7 @@
   },
   {
    "key": "vulns",
-   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 332 a week (rising)."
+   "text": "CISA added about 12 exploited vulnerabilities a week (rising); new high and critical CVEs ran about 338 a week (rising)."
   },
   {
    "key": "epss",
@@ -48,50 +48,50 @@
   }
  ],
  "claims": {
-  "total": 4668,
+  "total": 4672,
   "period_days": 30,
   "periods": [
-   1094,
-   1325,
-   2249
+   1079,
+   1346,
+   2247
   ],
-  "change_pct": 106,
+  "change_pct": 108,
   "surger": null,
   "periods_ex_surger": [
-   1094,
-   1325,
-   2249
+   1079,
+   1346,
+   2247
   ],
-  "change_pct_ex_surger": 106,
+  "change_pct_ex_surger": 108,
   "surger_peaks": [],
   "weekly": {
    "week_ending": [
-    "2026-10-14",
-    "2026-10-21",
-    "2026-10-28",
-    "2026-11-04",
-    "2026-11-11",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-12-02",
-    "2026-12-09",
-    "2026-12-16",
-    "2026-12-23",
-    "2026-12-30"
+    "2026-10-15",
+    "2026-10-22",
+    "2026-10-29",
+    "2026-11-05",
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-26",
+    "2026-12-03",
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-24",
+    "2026-12-31"
    ],
    "all": [
-    273,
-    266,
-    282,
-    261,
-    358,
-    328,
-    336,
-    331,
-    502,
-    530,
-    640,
-    380
+    299,
+    248,
+    277,
+    255,
+    335,
+    373,
+    325,
+    348,
+    549,
+    573,
+    539,
+    376
    ],
    "ex_surger": null
   },
@@ -99,34 +99,34 @@
    "Monday": 71.8,
    "Tuesday": 54.8,
    "Wednesday": 74.9,
-   "Thursday": 47.8,
-   "Friday": 61.0,
+   "Thursday": 46.8,
+   "Friday": 63.4,
    "Saturday": 32.2,
    "Sunday": 20.2
   },
-  "top5_share": 43,
-  "top10_share": 53,
-  "groups_active": 150,
+  "top5_share": 42,
+  "top10_share": 52,
+  "groups_active": 151,
   "steady": [
    {
     "name": "The Gentlemen",
     "periods": [
-     145,
-     118,
-     203
+     140,
+     122,
+     199
     ],
-    "total": 466,
+    "total": 461,
     "attack_id": "G1058",
     "attack_url": "https://attack.mitre.org/groups/G1058"
    },
    {
     "name": "Qilin",
     "periods": [
-     115,
-     82,
-     109
+     122,
+     75,
+     106
     ],
-    "total": 306,
+    "total": 303,
     "attack_id": "S1242",
     "attack_url": "https://attack.mitre.org/software/S1242"
    },
@@ -147,8 +147,8 @@
     "name": "n0n",
     "periods": [
      151,
-     296,
-     333
+     297,
+     332
     ],
     "total": 780,
     "attack_id": null,
@@ -159,33 +159,33 @@
     "periods": [
      10,
      17,
-     52
+     53
     ],
-    "total": 79,
+    "total": 80,
     "attack_id": null,
     "attack_url": null
    },
    {
     "name": "Rhysida",
     "periods": [
-     22,
+     20,
      34,
      43
     ],
-    "total": 99,
+    "total": 97,
     "attack_id": null,
     "attack_url": null
    },
    {
-    "name": "Play",
+    "name": "INC Ransom",
     "periods": [
-     18,
-     17,
-     36
+     21,
+     81,
+     32
     ],
-    "total": 71,
-    "attack_id": "G1040",
-    "attack_url": "https://attack.mitre.org/groups/G1040"
+    "total": 134,
+    "attack_id": "G1032",
+    "attack_url": "https://attack.mitre.org/groups/G1032"
    }
   ],
   "new": [
@@ -216,9 +216,9 @@
     "periods": [
      0,
      0,
-     37
+     38
     ],
-    "total": 37,
+    "total": 38,
     "attack_id": null,
     "attack_url": null
    },
@@ -245,7 +245,7 @@
     "attack_url": null
    },
    {
-    "name": "Memory hole",
+    "name": "Wasp",
     "periods": [
      0,
      0,
@@ -271,11 +271,11 @@
    {
     "name": "Krybit",
     "periods": [
-     14,
+     10,
      11,
      0
     ],
-    "total": 25,
+    "total": 21,
     "attack_id": null,
     "attack_url": null
    }
@@ -283,45 +283,45 @@
  },
  "vulns": {
   "kev": {
-   "total": 153,
-   "per_week": 12.5,
-   "first_half": 52,
-   "second_half": 98,
+   "total": 152,
+   "per_week": 12.2,
+   "first_half": 47,
+   "second_half": 99,
    "direction": "rising",
    "weekly": [
-    11,
-    9,
+    7,
     8,
-    6,
+    10,
+    4,
     11,
     7,
     19,
-    5,
-    11,
-    29,
-    19,
-    15
+    6,
+    14,
+    28,
+    16,
+    16
    ]
   },
   "cve": {
-   "total": 4089,
-   "per_week": 332.4,
-   "first_half": 523,
-   "second_half": 3466,
+   "total": 4196,
+   "per_week": 337.6,
+   "first_half": 473,
+   "second_half": 3578,
    "direction": "rising",
    "weekly": [
-    146,
-    83,
-    82,
-    61,
-    119,
-    32,
-    335,
-    427,
-    845,
-    636,
-    704,
-    519
+    97,
+    78,
+    79,
+    56,
+    114,
+    49,
+    456,
+    378,
+    889,
+    637,
+    638,
+    580
    ]
   },
   "epss": {
