@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:21:15Z",
+ "generated_at": "2027-01-01T07:35:52Z",
  "window": {
   "start": "2026-10-03",
   "end": "2026-12-31",
@@ -16,7 +16,7 @@
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (151 \u2192 332); Brain cipher (10 \u2192 53); Rhysida (20 \u2192 43); INC Ransom (21 \u2192 32)."
+   "text": "Climbing: n0n (151 \u2192 332); Brain cipher (10 \u2192 53); Rhysida (20 \u2192 43); Play (18 \u2192 29)."
   },
   {
    "key": "churn",
@@ -177,15 +177,15 @@
     "attack_url": null
    },
    {
-    "name": "INC Ransom",
+    "name": "Play",
     "periods": [
-     21,
-     81,
-     32
+     18,
+     24,
+     29
     ],
-    "total": 134,
-    "attack_id": "G1032",
-    "attack_url": "https://attack.mitre.org/groups/G1032"
+    "total": 71,
+    "attack_id": "G1040",
+    "attack_url": "https://attack.mitre.org/groups/G1040"
    }
   ],
   "new": [
