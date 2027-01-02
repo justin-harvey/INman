@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:54:21Z",
+ "generated_at": "2027-01-02T10:11:59Z",
  "window": {
   "start": "2026-10-04",
   "end": "2027-01-01",
@@ -16,7 +16,7 @@
   },
   {
    "key": "rising",
-   "text": "Climbing: n0n (156 \u2192 262); Brain cipher (10 \u2192 53); Rhysida (19 \u2192 43); Play (18 \u2192 29)."
+   "text": "Climbing: n0n (156 \u2192 262); Brain cipher (10 \u2192 53); Rhysida (19 \u2192 43); INC Ransom (21 \u2192 32)."
   },
   {
    "key": "churn",
@@ -32,7 +32,7 @@
   },
   {
    "key": "epss",
-   "text": "At least 21 new high and critical CVEs (0.5%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list)."
+   "text": "At least 20 new high and critical CVEs (0.5%) have a 10% or higher chance of being exploited within 30 days, by FIRST's EPSS score. Highest now: CVE-2022-0342 (100%, on CISA list), CVE-2026-142748 (100%, on CISA list), CVE-2025-29927 (99%, on CISA list)."
   },
   {
    "key": "sectors",
@@ -177,15 +177,15 @@
     "attack_url": null
    },
    {
-    "name": "Play",
+    "name": "INC Ransom",
     "periods": [
-     18,
-     24,
-     29
+     21,
+     82,
+     32
     ],
-    "total": 71,
-    "attack_id": "G1040",
-    "attack_url": "https://attack.mitre.org/groups/G1040"
+    "total": 135,
+    "attack_id": "G1032",
+    "attack_url": "https://attack.mitre.org/groups/G1032"
    }
   ],
   "new": [
@@ -326,7 +326,7 @@
   },
   "epss": {
    "threshold": 0.1,
-   "likely": 21,
+   "likely": 20,
    "share_pct": 0.5,
    "top": [
     {
